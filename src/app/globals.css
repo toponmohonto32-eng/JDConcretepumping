@@ -177,9 +177,15 @@ html {
   animation: shimmer 2s infinite;
 }
 
-/* Hero gradient overlay */
+/* Hero gradient overlay - dramatic full-bleed style like abconcretepumpservice.com */
 .hero-gradient {
-  background: linear-gradient(135deg, rgba(26,26,26,0.92) 0%, rgba(26,26,26,0.75) 50%, rgba(204,0,0,0.3) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(26,26,26,0.7) 0%,
+    rgba(26,26,26,0.5) 40%,
+    rgba(26,26,26,0.65) 70%,
+    rgba(26,26,26,0.92) 100%
+  );
 }
 
 /* Diagonal stripe pattern for construction theme */
@@ -191,6 +197,13 @@ html {
     rgba(0,0,0,0.02) 10px,
     rgba(0,0,0,0.02) 20px
   );
+}
+
+/* Full-bleed background image helper */
+.bg-cover-full {
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
 }
 
 /* Red gradient */

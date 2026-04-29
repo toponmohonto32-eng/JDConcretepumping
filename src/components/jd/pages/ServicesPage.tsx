@@ -159,10 +159,11 @@ export default function ServicesPage() {
     <>
       {/* ─── Hero Section ─── */}
       <section className="relative flex min-h-[480px] items-center justify-center overflow-hidden bg-jd-black">
+        <div className="absolute left-0 top-0 z-20 h-1 w-full bg-jd-red" />
         <img
           src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
           alt="Concrete pumping equipment at job site"
-          className="absolute inset-0 w-full h-full object-cover"
+          className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="concrete-pattern absolute inset-0" />
         <div className="absolute inset-0 bg-gradient-to-br from-jd-red/90 via-jd-red/70 to-jd-black" />

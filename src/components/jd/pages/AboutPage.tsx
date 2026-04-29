@@ -809,7 +809,7 @@ export default function AboutPage() {
         <img
           src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1920&q=80"
           alt=""
-          className="absolute inset-0 w-full h-full object-cover opacity-15"
+          className="absolute inset-0 w-full h-full object-cover object-center opacity-20"
         />
         {/* Decorative elements */}
         <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-jd-red/5" />

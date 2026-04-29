@@ -187,8 +187,16 @@ export default function ProjectDetailPage() {
     <>
       {/* Hero */}
       <section className="relative bg-jd-black pb-16 pt-32 sm:pt-40">
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80"
+            alt="Concrete pump project"
+            className="h-full w-full object-cover object-center opacity-25"
+          />
+        </div>
         <div className="concrete-pattern absolute inset-0" />
         <div className="hero-gradient absolute inset-0" />
+        <div className="absolute left-0 top-0 h-1 w-full bg-jd-red" />
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: -10 }}

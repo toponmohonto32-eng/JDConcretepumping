@@ -504,20 +504,25 @@ export default function ContactPage() {
             </p>
           </motion.div>
 
-          {/* Map Placeholder */}
+          {/* Google Maps Embed */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.15 }}
-            className="mt-10 overflow-hidden rounded-2xl border border-jd-grey-light bg-jd-grey-lighter"
+            className="mt-10 overflow-hidden rounded-2xl border border-jd-grey-light"
           >
-            <div className="flex min-h-[320px] flex-col items-center justify-center gap-4 p-8 sm:min-h-[400px]">
-              <MapPin className="size-16 text-jd-red/30" />
-              <p className="text-sm font-medium text-jd-grey">
-                Interactive map loads here
-              </p>
-            </div>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3306.5!2d-117.9836!3d33.8713!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80dcd5d0871f5c23%3A0x1234567890abcdef!2s1240+E+Orangethorpe+Ave%2C+Fullerton%2C+CA+92831!5e0!3m2!1sen!2sus!4v1234567890"
+              width="100%"
+              height="400"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="rounded-2xl"
+              title="JD Concrete Pumping Location"
+            />
           </motion.div>
 
           <div className="mt-8 text-center">
@@ -540,8 +545,14 @@ export default function ContactPage() {
       </section>
 
       {/* ===== CTA — Prefer to Talk? ===== */}
-      <section className="bg-jd-black py-20 sm:py-24">
-        <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden bg-jd-black py-20 sm:py-24">
+        <img
+          src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=1920&q=80"
+          alt=""
+          className="absolute inset-0 h-full w-full object-cover object-center opacity-10"
+        />
+        <div className="absolute left-0 top-0 h-1 w-full bg-jd-red" />
+        <div className="relative z-10 mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
 import { useNavStore, type PageSlug } from "@/lib/store";
 
@@ -27,12 +26,10 @@ export default function Footer() {
           {/* Column 1: Logo + description */}
           <div className="sm:col-span-2 lg:col-span-1">
             <button onClick={goHome} className="inline-block">
-              <Image
+              <img
                 src="/logo.svg"
                 alt="JD Concrete Pumping"
-                width={160}
-                height={40}
-                className="h-9 w-auto brightness-0 invert"
+                className="h-10 w-auto brightness-0 invert"
               />
             </button>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/50">

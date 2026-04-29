@@ -69,8 +69,9 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-jd-black">
+        <div className="absolute left-0 top-0 z-20 h-1 w-full bg-jd-red" />
         <div className="absolute inset-0">
-          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80" alt="Concrete pumping truck" className="h-full w-full object-cover" />
+          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80" alt="Concrete pumping truck" className="h-full w-full object-cover object-center" />
         </div>
         <div className="concrete-pattern absolute inset-0" />
         <div className="hero-gradient absolute inset-0" />
@@ -346,8 +347,14 @@ export default function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-jd-black py-20 sm:py-28">
-        <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden bg-jd-black py-20 sm:py-28">
+        <img
+          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
+          alt=""
+          className="absolute inset-0 h-full w-full object-cover opacity-10"
+        />
+        <div className="absolute left-0 top-0 h-1 w-full bg-jd-red" />
+        <div className="relative z-10 mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

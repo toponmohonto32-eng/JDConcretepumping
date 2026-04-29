@@ -1,21 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" width="52" height="52">
   <defs>
     <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#DD1111"/>
-      <stop offset="100%" stop-color="#BB0000"/>
+      <stop offset="0%" stop-color="#E01010"/>
+      <stop offset="100%" stop-color="#AA0000"/>
+    </linearGradient>
+    <linearGradient id="armGrad" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#CC0000"/>
+      <stop offset="100%" stop-color="#FF2020"/>
     </linearGradient>
   </defs>
-
-  <!-- Shield -->
-  <path d="M 3,2 L 45,2 L 45,27 Q 45,44 24,47 Q 3,44 3,27 Z" fill="url(#shieldGrad)"/>
-
-  <!-- Pump arm outline (subtle, behind JD) -->
-  <path d="M 21,38 L 21,31 L 27,23 L 35,15 L 40,9"
-        fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.18"/>
-
-  <!-- Small base platform -->
-  <rect x="17" y="37" width="9" height="2.5" rx="0.8" fill="#FFFFFF" opacity="0.12"/>
-
-  <!-- JD text inside shield -->
-  <text x="24" y="29" text-anchor="middle" font-family="Arial,Helvetica Neue,sans-serif" font-size="16" font-weight="900" fill="#FFFFFF" letter-spacing="0.8">JD</text>
+  <path d="M 4,3 L 48,3 L 48,28 Q 48,48 26,50 Q 4,48 4,28 Z" fill="url(#shieldGrad)" />
+  <path d="M 18,42 L 18,35 L 23,27 L 31,19 L 38,12 L 43,7"
+        fill="none" stroke="url(#armGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+  <circle cx="43" cy="7" r="1.5" fill="#FFFFFF" opacity="0.25"/>
+  <rect x="14" y="40" width="10" height="2.5" rx="1" fill="#FFFFFF" opacity="0.15"/>
+  <text x="26" y="33" text-anchor="middle" font-family="Arial Black, Arial, Helvetica Neue, sans-serif" font-size="20" font-weight="900" fill="#FFFFFF" letter-spacing="1.5">JD</text>
 </svg>

@@ -586,9 +586,10 @@ export default function ProcessPage() {
         <img
           src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80"
           alt=""
-          className="absolute inset-0 w-full h-full object-cover opacity-15"
+          className="absolute inset-0 w-full h-full object-cover object-center opacity-20"
         />
         <div className="absolute inset-0 opacity-15 concrete-pattern" />
+        <div className="absolute left-0 top-0 h-1 w-full bg-jd-red" />
 
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 text-center">
           <motion.div

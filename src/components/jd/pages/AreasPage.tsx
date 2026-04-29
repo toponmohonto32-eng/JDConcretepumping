@@ -306,8 +306,14 @@ export default function AreasPage() {
       </section>
 
       {/* ===== CTA — Don't See Your City? ===== */}
-      <section className="bg-jd-black py-20 sm:py-24">
-        <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden bg-jd-black py-20 sm:py-24">
+        <img
+          src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=1920&q=80"
+          alt=""
+          className="absolute inset-0 h-full w-full object-cover object-center opacity-10"
+        />
+        <div className="absolute left-0 top-0 h-1 w-full bg-jd-red" />
+        <div className="relative z-10 mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

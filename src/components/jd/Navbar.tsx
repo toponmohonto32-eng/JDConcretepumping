@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { Menu, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -53,12 +52,10 @@ export default function Navbar() {
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <button onClick={goHome} className="flex items-center">
-          <Image
+          <img
             src="/logo.svg"
             alt="JD Concrete Pumping"
-            width={144}
-            height={40}
-            className="h-9 w-36 sm:h-10 sm:w-auto"
+            className="h-10 w-auto sm:h-11"
           />
         </button>
 
@@ -116,12 +113,10 @@ export default function Navbar() {
               <SheetHeader className="border-b border-white/10 px-6 py-5">
                 <SheetTitle className="text-left text-white">
                   <div className="flex items-center gap-2">
-                    <Image
+                    <img
                       src="/logo-icon.svg"
                       alt="JD Concrete Pumping"
-                      width={32}
-                      height={32}
-                      className="rounded"
+                      className="h-8 w-8 rounded"
                     />
                     <span className="text-lg font-bold">JD Concrete Pumping</span>
                   </div>

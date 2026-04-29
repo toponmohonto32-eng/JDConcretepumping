@@ -539,8 +539,16 @@ export default function ServiceDetailPage() {
     <>
       {/* Hero */}
       <section className="relative bg-jd-black pb-16 pt-32 sm:pt-40">
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
+            alt="Concrete pumping equipment"
+            className="h-full w-full object-cover object-center opacity-30"
+          />
+        </div>
         <div className="concrete-pattern absolute inset-0" />
         <div className="hero-gradient absolute inset-0" />
+        <div className="absolute left-0 top-0 h-1 w-full bg-jd-red" />
         <div className="absolute -right-20 top-1/4 h-[400px] w-[400px] rounded-full bg-jd-red/10 blur-[120px]" />
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Breadcrumbs */}
