@@ -541,15 +541,13 @@ export default function ServiceDetailPage() {
       <section className="relative bg-jd-black pb-16 pt-32 sm:pt-40">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1725543186377-83b872c04bfd?w=1920&q=80"
+            src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80"
             alt="Concrete pumping equipment"
-            className="h-full w-full object-cover object-center opacity-30"
+            className="h-full w-full object-cover object-center opacity-25"
           />
         </div>
-        <div className="concrete-pattern absolute inset-0" />
-        <div className="hero-gradient absolute inset-0" />
-        <div className="absolute left-0 top-0 h-1 w-full bg-jd-red" />
-        <div className="absolute -right-20 top-1/4 h-[400px] w-[400px] rounded-full bg-jd-red/10 blur-[120px]" />
+        <div className="absolute inset-0 bg-jd-black/70" />
+        <div className="absolute left-0 top-0 h-1.5 w-full bg-jd-red" />
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {/* Breadcrumbs */}
           <motion.div
@@ -579,11 +577,11 @@ export default function ServiceDetailPage() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Button
                 onClick={() => navigate("contact")}
-                className="bg-jd-red hover:bg-jd-red-dark text-white"
+                className="h-12 rounded-md bg-jd-red px-6 text-sm font-bold uppercase tracking-wider text-white transition-colors hover:bg-jd-red-dark sm:h-14 sm:px-8 sm:text-base"
               >
                 Get a Free Estimate <ArrowRight className="ml-2 size-4" />
               </Button>
-              <Button asChild variant="outline" className="border-white/30 text-white hover:bg-white/10">
+              <Button asChild variant="outline" className="h-12 rounded-md border-2 border-white/30 bg-white/5 px-6 text-sm font-bold uppercase tracking-wider text-white backdrop-blur-sm transition-colors hover:border-white/50 hover:bg-white/10 sm:h-14 sm:px-8 sm:text-base">
                 <a href="tel:+16269267987">
                   <Phone className="mr-2 size-4" /> (626) 926-7987
                 </a>
@@ -720,8 +718,17 @@ export default function ServiceDetailPage() {
       </section>
 
       {/* CTA */}
-      <section className="bg-jd-black py-16 sm:py-20">
-        <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden bg-jd-black py-16 sm:py-20">
+        <div className="absolute inset-0">
+          <img
+            src="https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=1920&q=80"
+            alt="Construction site"
+            className="h-full w-full object-cover opacity-15"
+          />
+        </div>
+        <div className="absolute inset-0 bg-gradient-to-t from-jd-black via-jd-black/90 to-jd-black/80" />
+        <div className="absolute left-0 top-0 h-1.5 w-full bg-jd-red" />
+        <div className="relative z-10 mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -730,17 +737,17 @@ export default function ServiceDetailPage() {
             <h2 className="text-2xl font-extrabold text-white sm:text-3xl">
               Ready to Start Your {service.title} Project?
             </h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base text-white/60">
-              Get a free, no-obligation estimate. We&apos;ll get back to you within 1 hour during business hours.
+            <p className="mx-auto mt-4 max-w-2xl text-sm text-white/60 sm:text-base">
+              Get a free, no-obligation estimate. We respond within 1 hour during business hours.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Button
                 onClick={() => navigate("contact")}
-                className="bg-jd-red hover:bg-jd-red-dark text-white"
+                className="h-12 rounded-md bg-jd-red px-6 text-sm font-bold uppercase tracking-wider text-white transition-colors hover:bg-jd-red-dark sm:h-14 sm:px-8 sm:text-base"
               >
                 Get a Free Estimate <ArrowRight className="ml-2 size-4" />
               </Button>
-              <Button asChild variant="outline" className="border-white/30 text-white hover:bg-white/10">
+              <Button asChild variant="outline" className="h-12 rounded-md border-2 border-white/30 bg-white/5 px-6 text-sm font-bold uppercase tracking-wider text-white backdrop-blur-sm transition-colors hover:border-white/50 hover:bg-white/10 sm:h-14 sm:px-8 sm:text-base">
                 <a href="tel:+16269267987">
                   <Phone className="mr-2 size-4" /> (626) 926-7987
                 </a>
