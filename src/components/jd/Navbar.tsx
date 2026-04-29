@@ -16,10 +16,10 @@ import {
 
 const navLinks = [
   { label: "Services", href: "#services" },
-  { label: "About", href: "#why-best" },
+  { label: "About", href: "#about" },
   { label: "Process", href: "#process" },
   { label: "Projects", href: "#projects" },
-  { label: "Areas", href: "#areas" },
+  { label: "Areas", href: "#service-areas" },
   { label: "Contact", href: "#contact" },
 ];
 

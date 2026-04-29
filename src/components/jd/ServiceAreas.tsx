@@ -131,7 +131,7 @@ export default function ServiceAreas() {
         </motion.div>
 
         {/* Two-column layout */}
-        <div className="mt-14 grid gap-10 lg:grid-cols-2">
+        <div className="relative mt-14 grid gap-10 lg:grid-cols-2">
           {/* Orange County */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -151,9 +151,7 @@ export default function ServiceAreas() {
           </motion.div>
 
           {/* Red divider - hidden on mobile */}
-          <div className="hidden lg:block">
-            <div className="absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-jd-red/20" />
-          </div>
+          <div className="absolute left-1/2 top-0 hidden h-full w-px -translate-x-1/2 bg-jd-red/20 lg:block" />
 
           {/* Los Angeles County */}
           <motion.div

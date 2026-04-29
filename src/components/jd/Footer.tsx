@@ -5,8 +5,8 @@ import { Phone, Mail, MapPin, Clock } from "lucide-react";
 
 const quickLinks = [
   { label: "Services", href: "#services" },
-  { label: "About Us", href: "#why-choose-us" },
-  { label: "Our Process", href: "#services" },
+  { label: "About Us", href: "#about" },
+  { label: "Our Process", href: "#process" },
   { label: "Projects", href: "#projects" },
   { label: "Service Areas", href: "#service-areas" },
   { label: "Get Quote", href: "#quote" },
