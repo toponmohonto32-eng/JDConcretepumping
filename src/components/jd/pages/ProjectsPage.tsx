@@ -127,6 +127,17 @@ const filterTabs: ("All" | "Residential" | "Commercial" | "Pool Deck" | "Drivewa
   "Driveway",
 ];
 
+const projectImages: Record<string, string> = {
+  "custom-driveway-installation": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80",
+  "pool-deck-patio": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
+  "new-home-foundation": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80",
+  "commercial-retail-center": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80",
+  "backyard-oasis-patio": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80",
+  "adu-foundation": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80",
+  "stamped-concrete-driveway": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&q=80",
+  "townhome-complex": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80",
+};
+
 const containerVariants = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.08 } },
@@ -147,6 +158,11 @@ export default function ProjectsPage() {
     <>
       {/* Hero Section */}
       <section className="relative flex min-h-[420px] items-center justify-center overflow-hidden bg-jd-black sm:min-h-[480px]">
+        <img
+          src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1920&q=80"
+          alt="Construction project"
+          className="absolute inset-0 w-full h-full object-cover"
+        />
         <div className="concrete-pattern absolute inset-0" />
         <div className="hero-gradient absolute inset-0" />
         <div className="absolute -right-20 top-1/4 h-[500px] w-[500px] rounded-full bg-jd-red/10 blur-[120px]" />
@@ -219,17 +235,20 @@ export default function ProjectsPage() {
                   className="group cursor-pointer overflow-hidden rounded-xl border border-jd-grey-light bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-jd-red/5"
                 >
                   {/* Image Placeholder */}
-                  <div className="relative flex aspect-[16/10] items-center justify-center bg-gradient-to-br from-jd-grey-light to-jd-grey-lighter">
-                    <div className="flex flex-col items-center gap-2 text-jd-grey/30 transition-colors group-hover:text-jd-red/30">
-                      <HardHat className="size-14" />
-                      <span className="text-xs font-medium tracking-wide uppercase">Project Photo</span>
-                    </div>
-                    <div className="absolute left-3 top-3">
+                  <div className="relative flex aspect-[16/10] items-center justify-center overflow-hidden bg-gradient-to-br from-jd-grey-light to-jd-grey-lighter">
+                    <img
+                      src={projectImages[project.slug] || ""}
+                      alt={project.title}
+                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                      loading="lazy"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+                    <div className="absolute left-3 top-3 z-10">
                       <Badge className="bg-jd-red/90 px-3 py-1 text-xs font-semibold text-white hover:bg-jd-red/90">
                         {project.type}
                       </Badge>
                     </div>
-                    <div className="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1 text-xs text-white/90 backdrop-blur-sm">
+                    <div className="absolute bottom-3 right-3 z-10 flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1 text-xs text-white/90 backdrop-blur-sm">
                       <Ruler className="size-3" />
                       {project.size}
                     </div>
@@ -329,7 +348,12 @@ export default function ProjectsPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-jd-black py-20 sm:py-28">
+      <section className="relative bg-jd-black py-20 sm:py-28">
+        <img
+          src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1920&q=80"
+          alt=""
+          className="absolute inset-0 w-full h-full object-cover opacity-20"
+        />
         <div className="concrete-pattern absolute inset-0 opacity-30" />
         <div className="relative z-10 mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
           <motion.div

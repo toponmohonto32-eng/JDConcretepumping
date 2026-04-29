@@ -111,6 +111,11 @@ export default function ContactPage() {
     <>
       {/* ===== HERO ===== */}
       <section className="relative flex min-h-[420px] items-center justify-center overflow-hidden bg-jd-black sm:min-h-[480px]">
+        <img
+          src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1920&q=80"
+          alt="Construction site"
+          className="absolute inset-0 w-full h-full object-cover"
+        />
         <div className="concrete-pattern absolute inset-0" />
         <div className="hero-gradient absolute inset-0" />
         <div className="absolute -right-20 top-1/4 h-[400px] w-[400px] rounded-full bg-jd-red/10 blur-[120px]" />

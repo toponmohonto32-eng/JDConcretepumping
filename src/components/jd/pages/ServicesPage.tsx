@@ -140,6 +140,18 @@ const itemVariants = {
   },
 };
 
+const serviceImages: Record<string, string> = {
+  "boom-pump-hire": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80",
+  "ready-mix-concrete": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80",
+  "line-pump-hire": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80",
+  "residential-foundations": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80",
+  "driveways-sidewalks": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80",
+  "patios-pool-decks": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
+  "retaining-walls": "https://images.unsplash.com/photo-1590644365607-1c5a0a1e9b9c?w=600&q=80",
+  "commercial-projects": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80",
+  "emergency-services": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80",
+};
+
 export default function ServicesPage() {
   const navigate = useNavStore((s) => s.navigate);
 
@@ -147,6 +159,11 @@ export default function ServicesPage() {
     <>
       {/* ─── Hero Section ─── */}
       <section className="relative flex min-h-[480px] items-center justify-center overflow-hidden bg-jd-black">
+        <img
+          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
+          alt="Concrete pumping equipment at job site"
+          className="absolute inset-0 w-full h-full object-cover"
+        />
         <div className="concrete-pattern absolute inset-0" />
         <div className="absolute inset-0 bg-gradient-to-br from-jd-red/90 via-jd-red/70 to-jd-black" />
         <div className="absolute -right-24 top-1/4 h-[500px] w-[500px] rounded-full bg-white/5 blur-[120px]" />
@@ -236,12 +253,15 @@ export default function ServicesPage() {
                 onClick={() => navigate("service-detail", service.slug)}
                 className="group flex cursor-pointer flex-col overflow-hidden rounded-xl border border-jd-grey-light bg-white shadow-sm transition-all duration-300 hover:border-jd-red hover:shadow-lg hover:shadow-jd-red/5"
               >
-                {/* Placeholder image area */}
-                <div className="relative flex aspect-[4/3] items-center justify-center bg-jd-grey-lighter">
-                  <div className="flex flex-col items-center gap-2 text-jd-grey/30 transition-colors group-hover:text-jd-red/20">
-                    <HardHat className="size-12" />
-                    <span className="text-xs font-medium">Service Photo</span>
-                  </div>
+                {/* Service image */}
+                <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-jd-grey-lighter">
+                  <img
+                    src={serviceImages[service.slug] || ""}
+                    alt={service.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 </div>
 
                 {/* Card content */}

@@ -226,6 +226,11 @@ export default function AboutPage() {
       {/*  1. HERO SECTION                                             */}
       {/* ============================================================ */}
       <Section className="relative overflow-hidden bg-jd-black py-28 md:py-36" id="about-hero">
+        <img
+          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
+          alt="Concrete pumping team at work"
+          className="absolute inset-0 w-full h-full object-cover"
+        />
         {/* Concrete-pattern overlay */}
         <div
           className="pointer-events-none absolute inset-0 opacity-[0.04]"
@@ -303,6 +308,11 @@ export default function AboutPage() {
               variants={staggerContainer}
               className="relative overflow-hidden rounded-2xl bg-jd-black p-10 md:p-14"
             >
+              <img
+                src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80"
+                alt="Concrete pump equipment"
+                className="absolute inset-0 w-full h-full object-cover opacity-30"
+              />
               {/* Subtle decorative element */}
               <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-jd-red/10" />
               <div className="absolute -bottom-6 -left-6 h-24 w-24 rounded-full bg-jd-red/5" />
@@ -796,6 +806,11 @@ export default function AboutPage() {
       {/*  7. CTA SECTION                                              */}
       {/* ============================================================ */}
       <section className="relative overflow-hidden bg-jd-black py-20 md:py-28">
+        <img
+          src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1920&q=80"
+          alt=""
+          className="absolute inset-0 w-full h-full object-cover opacity-15"
+        />
         {/* Decorative elements */}
         <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-jd-red/5" />
         <div className="absolute -bottom-16 -left-16 h-48 w-48 rounded-full bg-jd-red/5" />

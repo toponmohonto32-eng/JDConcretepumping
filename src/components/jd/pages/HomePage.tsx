@@ -19,7 +19,6 @@ import {
   Siren,
   Truck,
   MapPin,
-  HardHat,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useNavStore } from "@/lib/store";
@@ -33,24 +32,24 @@ const trustBadges = [
 ];
 
 const quickServices = [
-  { icon: ArrowUpFromLine, title: "Boom Pump Hire", desc: "Reach up to 47 meters with state-of-the-art boom pumps.", slug: "boom-pump-hire" },
-  { icon: Truck, title: "Ready Mix Concrete Delivery", desc: "Quality concrete delivered on time. Custom mixes from 2,500 to 6,000+ PSI for any project size.", slug: "ready-mix-concrete" },
-  { icon: GitBranch, title: "Line Pump Hire", desc: "Flexible hose lines up to 200+ meters for tight access.", slug: "line-pump-hire" },
-  { icon: Home, title: "Residential Foundations", desc: "Precision placement for new homes, additions & ADUs.", slug: "residential-foundations" },
-  { icon: Car, title: "Driveways & Sidewalks", desc: "Stamped, colored & standard concrete paving.", slug: "driveways-sidewalks" },
-  { icon: Waves, title: "Patios & Pool Decks", desc: "Transform outdoor living with precision placement.", slug: "patios-pool-decks" },
-  { icon: BrickWall, title: "Retaining Walls", desc: "Engineered concrete for retaining walls.", slug: "retaining-walls" },
-  { icon: Building2, title: "Commercial Projects", desc: "Large-scale placement for commercial builds.", slug: "commercial-projects" },
-  { icon: Siren, title: "Emergency Services", desc: "24/7 rapid response for urgent projects.", slug: "emergency-services" },
+  { icon: ArrowUpFromLine, title: "Boom Pump Hire", desc: "Reach up to 47 meters with state-of-the-art boom pumps.", slug: "boom-pump-hire", image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80", typeLabel: "Equipment" },
+  { icon: Truck, title: "Ready Mix Concrete Delivery", desc: "Quality concrete delivered on time. Custom mixes from 2,500 to 6,000+ PSI for any project size.", slug: "ready-mix-concrete", image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80", typeLabel: "Delivery" },
+  { icon: GitBranch, title: "Line Pump Hire", desc: "Flexible hose lines up to 200+ meters for tight access.", slug: "line-pump-hire", image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80", typeLabel: "Equipment" },
+  { icon: Home, title: "Residential Foundations", desc: "Precision placement for new homes, additions & ADUs.", slug: "residential-foundations", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80", typeLabel: "Residential" },
+  { icon: Car, title: "Driveways & Sidewalks", desc: "Stamped, colored & standard concrete paving.", slug: "driveways-sidewalks", image: "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80", typeLabel: "Residential" },
+  { icon: Waves, title: "Patios & Pool Decks", desc: "Transform outdoor living with precision placement.", slug: "patios-pool-decks", image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80", typeLabel: "Outdoor" },
+  { icon: BrickWall, title: "Retaining Walls", desc: "Engineered concrete for retaining walls.", slug: "retaining-walls", image: "https://images.unsplash.com/photo-1590644365607-1c5a0a1e9b9c?w=600&q=80", typeLabel: "Structural" },
+  { icon: Building2, title: "Commercial Projects", desc: "Large-scale placement for commercial builds.", slug: "commercial-projects", image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80", typeLabel: "Commercial" },
+  { icon: Siren, title: "Emergency Services", desc: "24/7 rapid response for urgent projects.", slug: "emergency-services", image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80", typeLabel: "24/7" },
 ];
 
 const recentProjects = [
-  { title: "Custom Driveway Installation", location: "Anaheim Hills, CA", type: "Residential" },
-  { title: "Pool Deck & Patio", location: "Irvine, CA", type: "Pool Deck" },
-  { title: "New Home Foundation", location: "Yorba Linda, CA", type: "Residential" },
-  { title: "Commercial Retail Center", location: "Huntington Beach, CA", type: "Commercial" },
-  { title: "Backyard Oasis Patio", location: "Newport Beach, CA", type: "Pool Deck" },
-  { title: "ADU Foundation", location: "Fullerton, CA", type: "Residential" },
+  { title: "Custom Driveway Installation", location: "Anaheim Hills, CA", type: "Residential", image: "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80" },
+  { title: "Pool Deck & Patio", location: "Irvine, CA", type: "Pool Deck", image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" },
+  { title: "New Home Foundation", location: "Yorba Linda, CA", type: "Residential", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80" },
+  { title: "Commercial Retail Center", location: "Huntington Beach, CA", type: "Commercial", image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80" },
+  { title: "Backyard Oasis Patio", location: "Newport Beach, CA", type: "Pool Deck", image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" },
+  { title: "ADU Foundation", location: "Fullerton, CA", type: "Residential", image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80" },
 ];
 
 const containerVariants = {
@@ -70,6 +69,9 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-jd-black">
+        <div className="absolute inset-0">
+          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80" alt="Concrete pumping truck" className="h-full w-full object-cover" priority />
+        </div>
         <div className="concrete-pattern absolute inset-0" />
         <div className="hero-gradient absolute inset-0" />
         <div className="absolute -right-20 top-1/4 h-[500px] w-[500px] rounded-full bg-jd-red/10 blur-[120px]" />
@@ -185,16 +187,22 @@ export default function HomePage() {
                 key={service.title}
                 variants={itemVariants}
                 onClick={() => navigate("service-detail", service.slug)}
-                className="group cursor-pointer rounded-xl border border-jd-grey-light bg-white p-6 transition-all duration-300 hover:border-jd-red hover:shadow-lg hover:shadow-jd-red/5 sm:p-8"
+                className="group cursor-pointer overflow-hidden rounded-xl border border-jd-grey-light bg-white transition-all duration-300 hover:border-jd-red hover:shadow-lg hover:shadow-jd-red/5"
               >
-                <div className="flex size-14 items-center justify-center rounded-xl bg-jd-red/10 transition-colors group-hover:bg-jd-red/20">
-                  <service.icon className="size-7 text-jd-red" />
+                <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden bg-jd-grey-lighter">
+                  <img src={service.image} alt={service.title} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-jd-black/60 to-transparent" />
+                  <div className="absolute left-3 top-3">
+                    <span className="rounded-full bg-jd-red px-3 py-1 text-xs font-semibold text-white">{service.typeLabel}</span>
+                  </div>
                 </div>
-                <h3 className="mt-5 text-lg font-bold text-jd-black">{service.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-jd-grey">{service.desc}</p>
-                <span className="mt-4 inline-flex items-center text-sm font-semibold text-jd-red opacity-0 transition-opacity group-hover:opacity-100">
-                  Learn More <ArrowRight className="ml-1 size-4" />
-                </span>
+                <div className="p-5 sm:p-6">
+                  <h3 className="text-lg font-bold text-jd-black">{service.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-jd-grey">{service.desc}</p>
+                  <span className="mt-4 inline-flex items-center text-sm font-semibold text-jd-red opacity-0 transition-opacity group-hover:opacity-100">
+                    Learn More <ArrowRight className="ml-1 size-4" />
+                  </span>
+                </div>
               </motion.div>
             ))}
           </motion.div>
@@ -260,21 +268,18 @@ export default function HomePage() {
                 onClick={() => navigate("project-detail", project.title.toLowerCase().replace(/[^a-z0-9]+/g, "-"))}
                 className="group cursor-pointer overflow-hidden rounded-xl border border-jd-grey-light bg-white shadow-sm transition-all duration-300 hover:scale-[1.02] hover:shadow-lg"
               >
-                <div className="relative flex aspect-[16/10] items-center justify-center bg-jd-grey-light">
-                  <div className="flex flex-col items-center gap-2 text-jd-grey/40">
-                    <HardHat className="size-12" />
-                    <span className="text-xs font-medium">Project Photo</span>
-                  </div>
+                <div className="relative flex aspect-[16/10] items-center justify-center overflow-hidden bg-jd-grey-light">
+                  <img src={project.image} alt={project.title} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" loading="lazy" />
                   <div className="absolute left-3 top-3">
-                    <span className="rounded-full bg-jd-red/10 px-3 py-1 text-xs font-medium text-jd-red">{project.type}</span>
+                    <span className="rounded-full bg-jd-red/90 px-3 py-1 text-xs font-medium text-white">{project.type}</span>
+                  </div>
+                  <div className="absolute bottom-3 right-3 flex items-center gap-1.5 rounded-full bg-black/60 px-3 py-1 text-xs text-white/90 backdrop-blur-sm">
+                    <MapPin className="size-3" />
+                    {project.location}
                   </div>
                 </div>
                 <div className="p-5">
                   <h3 className="text-base font-bold text-jd-black transition-colors group-hover:text-jd-red">{project.title}</h3>
-                  <div className="mt-2 flex items-center gap-1.5 text-sm text-jd-grey">
-                    <MapPin className="size-3.5 shrink-0" />
-                    {project.location}
-                  </div>
                 </div>
               </motion.div>
             ))}
@@ -301,14 +306,11 @@ export default function HomePage() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: "-100px" }}
               transition={{ duration: 0.6 }}
-              className="relative flex min-h-[360px] flex-col items-center justify-center overflow-hidden bg-jd-black p-8 sm:min-h-[420px] lg:col-span-2 lg:rounded-l-2xl"
+              className="relative flex min-h-[360px] flex-col overflow-hidden bg-jd-black sm:min-h-[420px] lg:col-span-2 lg:rounded-l-2xl"
             >
-              <div className="concrete-pattern absolute inset-0" />
-              <div className="absolute right-0 top-1/2 h-1/2 w-1 -translate-y-1/2 rounded-full bg-jd-red" />
-              <div className="absolute left-6 top-6 h-8 w-8 border-l-2 border-t-2 border-jd-red/30" />
-              <div className="absolute bottom-6 right-6 h-8 w-8 border-b-2 border-r-2 border-jd-red/30" />
-              <div className="relative z-10 flex flex-col items-center text-center">
-                <HardHat className="mb-6 size-16 text-jd-red/80" />
+              <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="Construction workers" className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
+              <div className="absolute inset-0 bg-gradient-to-t from-jd-black/80 via-jd-black/30 to-transparent" />
+              <div className="relative z-10 flex h-full flex-col justify-end p-8">
                 <span className="text-7xl font-extrabold text-jd-red sm:text-8xl lg:text-9xl">22+</span>
                 <span className="mt-2 text-lg font-semibold tracking-wide text-white/90 sm:text-xl">Years Serving</span>
                 <span className="mt-1 text-sm text-white/50">Orange County &amp; Los Angeles County</span>

@@ -1,32 +1,148 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" fill="none">
-  <!-- JD Concrete Pumping Logo - California Edition -->
-  
-  <!-- Logo Icon - Shield with pump arm -->
-  <g transform="translate(0, 4)">
-    <!-- Shield background -->
-    <path d="M36 4 L64 4 L68 12 L68 44 C68 56 52 68 50 70 C48 68 32 56 32 44 L32 12 Z" fill="#CC0000" stroke="#CC0000" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" fill="none">
+  <defs>
+    <linearGradient id="shieldOuter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E00000"/>
+      <stop offset="50%" stop-color="#CC0000"/>
+      <stop offset="100%" stop-color="#AA0000"/>
+    </linearGradient>
+    <linearGradient id="shieldInner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B80000"/>
+      <stop offset="100%" stop-color="#900000"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===== SHIELD ICON ===== -->
+  <g transform="translate(0, 3)">
+    <!-- Outer shield -->
+    <path d="
+      M 12 5
+      L 60 5
+      Q 66 5 66 11
+      L 66 43
+      C 66 60 52 69 36 75
+      C 20 69 6 60 6 43
+      L 6 11
+      Q 6 5 12 5
+      Z" fill="url(#shieldOuter)"/>
+
     <!-- Inner shield -->
-    <path d="M38 9 L62 9 L65 16 L65 43 C65 52 52 63 50 64.5 C48 63 35 52 35 43 L35 16 Z" fill="#A00000"/>
-    <!-- Pump arm silhouette -->
-    <path d="M42 50 L42 34 L46 30 L58 30 L62 26 L66 26" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <!-- Joints -->
-    <circle cx="42" cy="34" r="3" fill="white"/>
-    <circle cx="58" cy="30" r="2.5" fill="white"/>
-    <!-- JD Letters -->
-    <text x="50" y="24" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="16" fill="white" letter-spacing="1">JD</text>
-    <!-- Pour dots -->
-    <circle cx="66" cy="26" r="1.5" fill="white" opacity="0.6"/>
-    <circle cx="67" cy="29" r="1" fill="white" opacity="0.4"/>
+    <path d="
+      M 14.5 9.5
+      L 57.5 9.5
+      Q 62 9.5 62 14
+      L 62 42
+      C 62 56 51 64 36 70
+      C 21 64 10 56 10 42
+      L 10 14
+      Q 10 9.5 14.5 9.5
+      Z" fill="url(#shieldInner)"/>
+
+    <!-- Subtle top highlight -->
+    <path d="
+      M 14.5 9.5
+      L 57.5 9.5
+      Q 62 9.5 62 14
+      L 62 24
+      L 10 24
+      L 10 14
+      Q 10 9.5 14.5 9.5
+      Z" fill="white" opacity="0.06"/>
+
+    <!-- Inner border accent -->
+    <path d="
+      M 14.5 9.5
+      L 57.5 9.5
+      Q 62 9.5 62 14
+      L 62 42
+      C 62 56 51 64 36 70
+      C 21 64 10 56 10 42
+      L 10 14
+      Q 10 9.5 14.5 9.5
+      Z" fill="none" stroke="white" stroke-width="0.5" opacity="0.12"/>
+
+    <!-- Concrete pump boom arm -->
+    <g opacity="0.88">
+      <!-- Main boom segments -->
+      <path d="
+        M 22 60
+        L 22 46
+        L 30 40
+        L 48 40
+        L 55 29
+      " stroke="white" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+      <!-- Boom joint circles -->
+      <circle cx="22" cy="46" r="3" fill="white"/>
+      <circle cx="48" cy="40" r="2.5" fill="white"/>
+
+      <!-- Nozzle end -->
+      <circle cx="55" cy="29" r="2.2" fill="white" opacity="0.8"/>
+
+      <!-- Pour stream dots -->
+      <circle cx="56.2" cy="33" r="1.6" fill="white" opacity="0.45"/>
+      <circle cx="55.5" cy="36.5" r="1.1" fill="white" opacity="0.28"/>
+      <circle cx="56.8" cy="39.5" r="0.7" fill="white" opacity="0.15"/>
+    </g>
+
+    <!-- JD Lettermark -->
+    <text
+      x="36"
+      y="33"
+      text-anchor="middle"
+      font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+      font-weight="900"
+      font-size="22"
+      fill="white"
+      letter-spacing="2"
+    >JD</text>
   </g>
-  
-  <!-- Company Name -->
-  <text x="82" y="32" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="22" fill="#1A1A1A" letter-spacing="0.5">JD</text>
-  <text x="104" y="32" font-family="Arial, sans-serif" font-weight="400" font-size="22" fill="#CC0000" letter-spacing="0.5">CONCRETE</text>
-  <text x="82" y="52" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#555555" letter-spacing="3">PUMPING</text>
-  
+
+  <!-- ===== TEXT SECTION ===== -->
+
+  <!-- "JD" - bold primary -->
+  <text
+    x="80"
+    y="35"
+    font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+    font-weight="900"
+    font-size="28"
+    fill="#1A1A1A"
+    letter-spacing="1"
+  >JD</text>
+
+  <!-- "CONCRETE" - red -->
+  <text
+    x="120"
+    y="35"
+    font-family="'Helvetica Neue', 'Arial Black', Arial, sans-serif"
+    font-weight="800"
+    font-size="21"
+    fill="#CC0000"
+    letter-spacing="1.5"
+  >CONCRETE</text>
+
+  <!-- "PUMPING" - dark grey, tracked out -->
+  <text
+    x="80"
+    y="53"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+    font-weight="700"
+    font-size="15"
+    fill="#555555"
+    letter-spacing="5.5"
+  >PUMPING</text>
+
   <!-- Red accent line -->
-  <rect x="82" y="58" width="80" height="2" fill="#CC0000" rx="1"/>
-  
+  <rect x="80" y="59" width="105" height="2.5" fill="#CC0000" rx="1.25"/>
+
   <!-- Tagline -->
-  <text x="82" y="72" font-family="Arial, sans-serif" font-weight="400" font-size="8" fill="#999999" letter-spacing="2">ORANGE COUNTY &amp; LOS ANGELES</text>
+  <text
+    x="80"
+    y="72"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+    font-weight="600"
+    font-size="7.5"
+    fill="#888888"
+    letter-spacing="2.8"
+  >ORANGE COUNTY &amp; LOS ANGELES</text>
 </svg>

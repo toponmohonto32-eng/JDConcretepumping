@@ -145,6 +145,17 @@ const typeColors: Record<string, string> = {
   Driveway: "bg-jd-charcoal/10 text-jd-charcoal",
 };
 
+const projectImages: Record<string, string> = {
+  "custom-driveway-installation": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1200&q=80",
+  "pool-deck-patio": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80",
+  "new-home-foundation": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80",
+  "commercial-retail-center": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200&q=80",
+  "backyard-oasis-patio": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80",
+  "adu-foundation": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=1200&q=80",
+  "stamped-concrete-driveway": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1200&q=80",
+  "townhome-complex": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80",
+};
+
 export default function ProjectDetailPage() {
   const pageParam = useNavStore((s) => s.pageParam);
   const navigate = useNavStore((s) => s.navigate);
@@ -202,14 +213,18 @@ export default function ProjectDetailPage() {
         </div>
       </section>
 
-      {/* Project Image Placeholder */}
+      {/* Project Image */}
       <section className="bg-jd-grey-lighter py-8">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex aspect-[21/9] items-center justify-center rounded-2xl bg-jd-grey-light">
-            <div className="flex flex-col items-center gap-3 text-jd-grey/30">
-              <HardHat className="size-16" />
-              <span className="text-sm font-medium">Project Photo</span>
-              <span className="text-xs">{project.title} — {project.location}</span>
+          <div className="relative flex aspect-[21/9] items-center justify-center overflow-hidden rounded-2xl bg-jd-grey-light">
+            <img
+              src={projectImages[project.slug] || ""}
+              alt={project.title}
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
+            <div className="absolute bottom-6 left-6 z-10">
+              <Badge className={`${typeColors[project.type]} border-0 text-sm`}>{project.type}</Badge>
             </div>
           </div>
         </div>
@@ -321,10 +336,16 @@ export default function ProjectDetailPage() {
                 onClick={() => navigate("project-detail", p.slug)}
                 className="group cursor-pointer overflow-hidden rounded-xl border border-jd-grey-light bg-white shadow-sm transition-all hover:scale-[1.02] hover:shadow-lg"
               >
-                <div className="relative flex aspect-[16/10] items-center justify-center bg-jd-grey-light">
-                  <HardHat className="size-10 text-jd-grey/30" />
-                  <div className="absolute left-3 top-3">
-                    <span className={`rounded-full px-3 py-1 text-xs font-medium ${typeColors[p.type]}`}>{p.type}</span>
+                <div className="relative flex aspect-[16/10] items-center justify-center overflow-hidden bg-jd-grey-light">
+                  <img
+                    src={projectImages[p.slug] || ""}
+                    alt={p.title}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                    loading="lazy"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+                  <div className="absolute left-3 top-3 z-10">
+                    <span className={`rounded-full px-3 py-1 text-xs font-medium text-white bg-black/50 backdrop-blur-sm`}>{p.type}</span>
                   </div>
                 </div>
                 <div className="p-5">
