@@ -1,0 +1,267 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font-sans); }
+.wrap { padding: 1.5rem 0; }
+.section-title { font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-tertiary); margin-bottom: 12px; }
+.card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1rem 1.25rem; }
+.tag { display: inline-block; font-size: 11px; font-weight: 500; padding: 3px 8px; border-radius: 4px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+.grid4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px; }
+.row { display: flex; gap: 10px; align-items: flex-start; }
+.dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; margin-top: 5px; }
+h2 { font-size: 18px; font-weight: 500; color: var(--color-text-primary); }
+h3 { font-size: 14px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 6px; }
+p, li { font-size: 13px; color: var(--color-text-secondary); line-height: 1.6; }
+.sep { border: none; border-top: 0.5px solid var(--color-border-tertiary); margin: 1.5rem 0; }
+.hero-card { background: var(--color-background-secondary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1.5rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.badge-row { display: flex; gap: 6px; flex-wrap: wrap; }
+.score-bar { height: 4px; border-radius: 2px; background: var(--color-border-tertiary); overflow: hidden; margin-top: 4px; }
+.score-fill { height: 100%; border-radius: 2px; }
+.page-pill { background: var(--color-background-secondary); border: 0.5px solid var(--color-border-secondary); border-radius: 20px; padding: 4px 12px; font-size: 12px; font-weight: 500; color: var(--color-text-secondary); display: inline-flex; align-items: center; gap: 5px; }
+.num { font-size: 24px; font-weight: 500; color: var(--color-text-primary); }
+.metric-card { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 0.75rem 1rem; }
+</style>
+
+<div class="wrap">
+
+<div class="hero-card">
+  <div>
+    <p style="font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--color-text-tertiary);margin-bottom:6px">Website Strategy</p>
+    <h2 style="font-size:22px;margin-bottom:8px">JD Concrete Pumping</h2>
+    <p style="font-size:13px;color:var(--color-text-secondary);max-width:400px">Competitor-beating UI/UX strategy — London & South-East England market. Full-stack website plan with SEO, animations, lead generation & booking workflow.</p>
+  </div>
+  <div style="text-align:right;flex-shrink:0">
+    <div style="font-size:11px;color:var(--color-text-tertiary);margin-bottom:4px">Target Score</div>
+    <div class="num">100</div>
+    <div style="font-size:11px;color:var(--color-text-tertiary)">vs avg competitor 54/100</div>
+  </div>
+</div>
+
+<p class="section-title">Competitor Analysis</p>
+<div class="grid3" style="margin-bottom:1.5rem">
+  <div class="card">
+    <h3 style="font-size:13px">JDE Pumping (Michigan)</h3>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--color-text-secondary)"><span>Design</span><span>60</span></div>
+      <div class="score-bar"><div class="score-fill" style="width:60%;background:#378ADD"></div></div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--color-text-secondary)"><span>UX</span><span>55</span></div>
+      <div class="score-bar"><div class="score-fill" style="width:55%;background:#378ADD"></div></div>
+    </div>
+    <div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--color-text-secondary)"><span>SEO</span><span>70</span></div>
+      <div class="score-bar"><div class="score-fill" style="width:70%;background:#378ADD"></div></div>
+    </div>
+    <div class="badge-row" style="margin-top:10px">
+      <span class="tag" style="background:#E6F1FB;color:#0C447C">Fleet showcase</span>
+      <span class="tag" style="background:#FCEBEB;color:#791F1F">No booking</span>
+    </div>
+  </div>
+  <div class="card">
+    <h3 style="font-size:13px">Conco Companies (US)</h3>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--color-text-secondary)"><span>Design</span><span>72</span></div>
+      <div class="score-bar"><div class="score-fill" style="width:72%;background:#1D9E75"></div></div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--color-text-secondary)"><span>UX</span><span>68</span></div>
+      <div class="score-bar"><div class="score-fill" style="width:68%;background:#1D9E75"></div></div>
+    </div>
+    <div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--color-text-secondary)"><span>SEO</span><span>75</span></div>
+      <div class="score-bar"><div class="score-fill" style="width:75%;background:#1D9E75"></div></div>
+    </div>
+    <div class="badge-row" style="margin-top:10px">
+      <span class="tag" style="background:#E1F5EE;color:#085041">App booking</span>
+      <span class="tag" style="background:#FCEBEB;color:#791F1F">Slow mobile</span>
+    </div>
+  </div>
+  <div class="card">
+    <h3 style="font-size:13px">JD Pumping GTA (Canada)</h3>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--color-text-secondary)"><span>Design</span><span>40</span></div>
+      <div class="score-bar"><div class="score-fill" style="width:40%;background:#D85A30"></div></div>
+    </div>
+    <div style="margin-bottom:8px">
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--color-text-secondary)"><span>UX</span><span>35</span></div>
+      <div class="score-bar"><div class="score-fill" style="width:35%;background:#D85A30"></div></div>
+    </div>
+    <div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--color-text-secondary)"><span>SEO</span><span>30</span></div>
+      <div class="score-bar"><div class="score-fill" style="width:30%;background:#D85A30"></div></div>
+    </div>
+    <div class="badge-row" style="margin-top:10px">
+      <span class="tag" style="background:#FAEEDA;color:#633806">Basic template</span>
+      <span class="tag" style="background:#FCEBEB;color:#791F1F">No animations</span>
+    </div>
+  </div>
+</div>
+
+<p class="section-title">Competitive Gaps — Opportunities for JD</p>
+<div class="grid2" style="margin-bottom:1.5rem">
+  <div class="card">
+    <h3>What competitors are missing</h3>
+    <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+      <div class="row"><div class="dot" style="background:#E24B4A"></div><p>No real-time quote calculators or instant pricing</p></div>
+      <div class="row"><div class="dot" style="background:#E24B4A"></div><p>No online job booking / scheduling system</p></div>
+      <div class="row"><div class="dot" style="background:#E24B4A"></div><p>No project portfolio with before/after visuals</p></div>
+      <div class="row"><div class="dot" style="background:#E24B4A"></div><p>No video hero sections or pump animations</p></div>
+      <div class="row"><div class="dot" style="background:#E24B4A"></div><p>Weak mobile UX — no click-to-call CTAs</p></div>
+      <div class="row"><div class="dot" style="background:#E24B4A"></div><p>No trust badges, ACPA certs, or insurance shown</p></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>JD's winning advantages to highlight</h3>
+    <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px">
+      <div class="row"><div class="dot" style="background:#1D9E75"></div><p>London & South-East coverage (local SEO dominance)</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75"></div><p>Boom pump + line pump dual capability</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75"></div><p>All project sizes — from residential to commercial</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75"></div><p>Safety-first commitment — highlight certifications</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75"></div><p>Precision & reliability as brand pillars</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75"></div><p>24/7 emergency call feature (no competitor has it)</p></div>
+    </div>
+  </div>
+</div>
+
+<p class="section-title">Website Pages & Architecture</p>
+<div class="badge-row" style="margin-bottom:1.5rem;gap:8px">
+  <span class="page-pill">🏠 Home</span>
+  <span class="page-pill">⚙️ Services</span>
+  <span class="page-pill">💥 Boom Pumps</span>
+  <span class="page-pill">🔗 Line Pumps</span>
+  <span class="page-pill">🏗️ Projects</span>
+  <span class="page-pill">📋 Quote</span>
+  <span class="page-pill">ℹ️ About</span>
+  <span class="page-pill">📰 Blog/News</span>
+  <span class="page-pill">📞 Contact</span>
+  <span class="page-pill">🔒 Client Portal</span>
+</div>
+
+<p class="section-title">Frontend UI/UX Design System</p>
+<div class="grid2" style="margin-bottom:1.5rem">
+  <div class="card">
+    <h3>Color palette</h3>
+    <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+      <div style="text-align:center"><div style="width:36px;height:36px;border-radius:6px;background:#1A1A2E"></div><p style="font-size:10px;margin-top:4px;color:var(--color-text-tertiary)">Navy</p></div>
+      <div style="text-align:center"><div style="width:36px;height:36px;border-radius:6px;background:#E85D04"></div><p style="font-size:10px;margin-top:4px;color:var(--color-text-tertiary)">Concrete Orange</p></div>
+      <div style="text-align:center"><div style="width:36px;height:36px;border-radius:6px;background:#F5F5F0"></div><p style="font-size:10px;margin-top:4px;color:var(--color-text-tertiary)">Off-white</p></div>
+      <div style="text-align:center"><div style="width:36px;height:36px;border-radius:6px;background:#2D2D2D"></div><p style="font-size:10px;margin-top:4px;color:var(--color-text-tertiary)">Charcoal</p></div>
+      <div style="text-align:center"><div style="width:36px;height:36px;border-radius:6px;background:#C0C0C0"></div><p style="font-size:10px;margin-top:4px;color:var(--color-text-tertiary)">Steel Gray</p></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Typography</h3>
+    <div style="margin-top:10px;display:flex;flex-direction:column;gap:6px">
+      <div style="font-size:22px;font-weight:500;color:var(--color-text-primary)">Bebas Neue</div>
+      <div style="font-size:14px;color:var(--color-text-secondary)">Headlines — bold, industrial feel</div>
+      <div style="height:0.5px;background:var(--color-border-tertiary);margin:6px 0"></div>
+      <div style="font-size:16px;font-weight:400;color:var(--color-text-primary)">Inter / DM Sans</div>
+      <div style="font-size:13px;color:var(--color-text-secondary)">Body — clean, modern readability</div>
+    </div>
+  </div>
+</div>
+
+<p class="section-title">Key Animations & Interactions</p>
+<div class="grid3" style="margin-bottom:1.5rem">
+  <div class="metric-card">
+    <h3 style="font-size:12px">Hero Section</h3>
+    <p>Particle/concrete-pour animated background. Boom arm SVG animation. Scroll-triggered counter stats.</p>
+  </div>
+  <div class="metric-card">
+    <h3 style="font-size:12px">Service Cards</h3>
+    <p>3D tilt on hover. Icon pulse animations. Stagger reveal on scroll with Framer Motion / GSAP.</p>
+  </div>
+  <div class="metric-card">
+    <h3 style="font-size:12px">Quote Calculator</h3>
+    <p>Live slider UI. Animated price reveal. Map radius selector for service area.</p>
+  </div>
+  <div class="metric-card">
+    <h3 style="font-size:12px">Project Gallery</h3>
+    <p>Masonry grid with filter tabs. Lightbox with before/after slider. Video embed support.</p>
+  </div>
+  <div class="metric-card">
+    <h3 style="font-size:12px">Stats Counter</h3>
+    <p>Odometer-style number roll-up. "500+ Projects", "15+ Years", "24/7 Support" triggers on viewport enter.</p>
+  </div>
+  <div class="metric-card">
+    <h3 style="font-size:12px">Floating CTA</h3>
+    <p>Sticky "Get a Quote" button. Mobile: bottom bar with call + quote. Emergency call pulse effect.</p>
+  </div>
+</div>
+
+<p class="section-title">Backend & Workflow Functions</p>
+<div class="grid2" style="margin-bottom:1.5rem">
+  <div class="card">
+    <h3>Core backend features</h3>
+    <div style="display:flex;flex-direction:column;gap:6px;margin-top:8px">
+      <div class="row"><div class="dot" style="background:#378ADD;flex-shrink:0"></div><p>Quote request form → email + CRM (HubSpot/Pipedrive)</p></div>
+      <div class="row"><div class="dot" style="background:#378ADD;flex-shrink:0"></div><p>Job scheduling calendar (Calendly or custom)</p></div>
+      <div class="row"><div class="dot" style="background:#378ADD;flex-shrink:0"></div><p>SMS/email confirmation automation (Twilio/SendGrid)</p></div>
+      <div class="row"><div class="dot" style="background:#378ADD;flex-shrink:0"></div><p>Contact form → Slack/email notification</p></div>
+      <div class="row"><div class="dot" style="background:#378ADD;flex-shrink:0"></div><p>Blog/CMS (Sanity.io or WordPress headless)</p></div>
+      <div class="row"><div class="dot" style="background:#378ADD;flex-shrink:0"></div><p>Google Reviews API integration (auto-display)</p></div>
+      <div class="row"><div class="dot" style="background:#378ADD;flex-shrink:0"></div><p>Analytics: GA4 + Hotjar heatmaps</p></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>SEO strategy</h3>
+    <div style="display:flex;flex-direction:column;gap:6px;margin-top:8px">
+      <div class="row"><div class="dot" style="background:#1D9E75;flex-shrink:0"></div><p>Target: "concrete pumping London", "boom pump hire Kent"</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75;flex-shrink:0"></div><p>Local landing pages per county (Kent, Surrey, Essex)</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75;flex-shrink:0"></div><p>Schema markup: LocalBusiness, Service, Review, FAQ</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75;flex-shrink:0"></div><p>Google Business Profile optimized & linked</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75;flex-shrink:0"></div><p>Core Web Vitals: LCP &lt;2.5s, CLS &lt;0.1, FID &lt;100ms</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75;flex-shrink:0"></div><p>Blog: "How concrete pumping works", "Cost guide 2025"</p></div>
+      <div class="row"><div class="dot" style="background:#1D9E75;flex-shrink:0"></div><p>Backlink strategy: construction directories, ACPA</p></div>
+    </div>
+  </div>
+</div>
+
+<p class="section-title">Tech Stack Recommendation</p>
+<div class="grid4" style="margin-bottom:1rem">
+  <div class="metric-card" style="text-align:center">
+    <div style="font-size:20px;margin-bottom:4px">⚛️</div>
+    <p style="font-size:12px;font-weight:500;color:var(--color-text-primary)">Next.js 14</p>
+    <p style="font-size:11px">Frontend + SSR/SSG</p>
+  </div>
+  <div class="metric-card" style="text-align:center">
+    <div style="font-size:20px;margin-bottom:4px">🎨</div>
+    <p style="font-size:12px;font-weight:500;color:var(--color-text-primary)">Tailwind CSS</p>
+    <p style="font-size:11px">Styling system</p>
+  </div>
+  <div class="metric-card" style="text-align:center">
+    <div style="font-size:20px;margin-bottom:4px">🎬</div>
+    <p style="font-size:12px;font-weight:500;color:var(--color-text-primary)">Framer Motion</p>
+    <p style="font-size:11px">Animations</p>
+  </div>
+  <div class="metric-card" style="text-align:center">
+    <div style="font-size:20px;margin-bottom:4px">📦</div>
+    <p style="font-size:12px;font-weight:500;color:var(--color-text-primary)">Sanity CMS</p>
+    <p style="font-size:11px">Content / Blog</p>
+  </div>
+  <div class="metric-card" style="text-align:center">
+    <div style="font-size:20px;margin-bottom:4px">☁️</div>
+    <p style="font-size:12px;font-weight:500;color:var(--color-text-primary)">Vercel</p>
+    <p style="font-size:11px">Deploy + Edge</p>
+  </div>
+  <div class="metric-card" style="text-align:center">
+    <div style="font-size:20px;margin-bottom:4px">📧</div>
+    <p style="font-size:12px;font-weight:500;color:var(--color-text-primary)">SendGrid</p>
+    <p style="font-size:11px">Email automation</p>
+  </div>
+  <div class="metric-card" style="text-align:center">
+    <div style="font-size:20px;margin-bottom:4px">🗺️</div>
+    <p style="font-size:12px;font-weight:500;color:var(--color-text-primary)">Google Maps API</p>
+    <p style="font-size:11px">Service area map</p>
+  </div>
+  <div class="metric-card" style="text-align:center">
+    <div style="font-size:20px;margin-bottom:4px">📊</div>
+    <p style="font-size:12px;font-weight:500;color:var(--color-text-primary)">GA4 + Hotjar</p>
+    <p style="font-size:11px">Analytics</p>
+  </div>
+</div>
+
+</div>
