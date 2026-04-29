@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Menu, Phone, X } from "lucide-react";
+import { Menu, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   Sheet,
@@ -16,8 +16,10 @@ import {
 
 const navLinks = [
   { label: "Services", href: "#services" },
+  { label: "About", href: "#why-best" },
+  { label: "Process", href: "#process" },
   { label: "Projects", href: "#projects" },
-  { label: "About", href: "#why-choose-us" },
+  { label: "Areas", href: "#areas" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -54,19 +56,19 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2">
+        <Link href="/" className="flex items-center">
           <Image
             src="/logo.svg"
             alt="JD Concrete Pumping"
-            width={160}
+            width={144}
             height={40}
-            className="h-8 w-auto sm:h-10"
+            className="h-9 w-36 sm:h-10 sm:w-auto"
             priority
           />
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden items-center gap-8 lg:flex">
+        <div className="hidden items-center gap-7 xl:flex">
           {navLinks.map((link) => (
             <button
               key={link.href}
@@ -79,13 +81,13 @@ export default function Navbar() {
         </div>
 
         {/* Desktop CTA + Phone */}
-        <div className="hidden items-center gap-4 lg:flex">
+        <div className="hidden items-center gap-4 xl:flex">
           <a
-            href="tel:01708123456"
+            href="tel:7145550199"
             className="flex items-center gap-2 text-sm font-medium text-white/80 transition-colors hover:text-white"
           >
             <Phone className="size-4" />
-            01708 123 456
+            (714) 555-0199
           </a>
           <Button
             onClick={() => handleLinkClick("#quote")}
@@ -96,13 +98,13 @@ export default function Navbar() {
         </div>
 
         {/* Mobile: Phone + Hamburger */}
-        <div className="flex items-center gap-3 lg:hidden">
+        <div className="flex items-center gap-3 xl:hidden">
           <a
-            href="tel:01708123456"
+            href="tel:7145550199"
             className="flex items-center gap-1.5 text-sm font-medium text-white/90"
           >
             <Phone className="size-4" />
-            <span className="hidden sm:inline">01708 123 456</span>
+            <span className="hidden sm:inline">(714) 555-0199</span>
           </a>
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <button
@@ -139,12 +141,12 @@ export default function Navbar() {
                 <div className="my-4 border-t border-white/10" />
                 <SheetClose asChild>
                   <a
-                    href="tel:01708123456"
+                    href="tel:7145550199"
                     className="flex items-center gap-3 rounded-lg px-4 py-3 text-white/80 hover:bg-white/10"
                   >
                     <Phone className="size-5 text-jd-red" />
                     <span className="text-base font-medium">
-                      01708 123 456
+                      (714) 555-0199
                     </span>
                   </a>
                 </SheetClose>

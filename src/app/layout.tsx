@@ -14,38 +14,45 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "JD Concrete Pumping | Professional Concrete Pump Hire in London & South East",
+  title:
+    "JD Concrete Pumping | Southern California's Most Trusted Concrete Pumping — Orange County & Los Angeles",
   description:
-    "JD Concrete Pumping provides professional boom pump and line pump hire services across London, Kent, Surrey, Essex and the South East. 24/7 emergency service available. Get a free quote today.",
+    "JD Concrete Pumping serves Orange County and Los Angeles County homeowners with professional boom pump and line pump services. 4.9★ rated, licensed & insured since 2003. Free estimates. Call (714) 555-0199.",
   keywords: [
-    "concrete pumping London",
-    "boom pump hire",
-    "line pump hire",
-    "concrete pump Kent",
-    "concrete pump Surrey",
-    "concrete pump Essex",
+    "concrete pumping Orange County",
+    "concrete pumping Los Angeles",
+    "concrete pump hire Anaheim",
+    "concrete pump Irvine",
+    "concrete pump Long Beach",
+    "boom pump California",
+    "line pump California",
+    "residential concrete pumping",
+    "concrete driveway",
+    "concrete patio",
+    "pool deck concrete",
+    "concrete foundation",
     "JD Concrete Pumping",
-    "pumped concrete London",
-    "concrete delivery",
-    "construction pumping",
+    "concrete pump near me",
+    "concrete pumping Southern California",
   ],
   authors: [{ name: "JD Concrete Pumping" }],
   icons: {
     icon: "/logo-icon.svg",
   },
   openGraph: {
-    title: "JD Concrete Pumping | Professional Concrete Pump Hire",
+    title:
+      "JD Concrete Pumping | Southern California's Most Trusted Concrete Pumping",
     description:
-      "London & South East's trusted concrete pumping specialists. Boom & line pump hire for residential and commercial projects.",
+      "Serving Orange County & LA County homeowners since 2003. 4.9★ Google rating, 1,000+ projects completed. Licensed & insured. Free estimates.",
     type: "website",
-    locale: "en_GB",
+    locale: "en_US",
     siteName: "JD Concrete Pumping",
   },
   twitter: {
     card: "summary_large_image",
-    title: "JD Concrete Pumping | Professional Concrete Pump Hire",
+    title: "JD Concrete Pumping | Orange County & LA",
     description:
-      "London & South East's trusted concrete pumping specialists.",
+      "Southern California's most trusted concrete pumping company. 4.9★ rated, 22+ years experience.",
   },
 };
 

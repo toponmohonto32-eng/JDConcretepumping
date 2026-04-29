@@ -6,12 +6,13 @@ import { motion, useInView } from "framer-motion";
 interface StatItemProps {
   value: string;
   suffix: string;
+  prefix?: string;
   label: string;
   numericValue: number;
   delay: number;
 }
 
-function StatItem({ value, suffix, label, numericValue, delay }: StatItemProps) {
+function StatItem({ value, suffix, prefix, label, numericValue, delay }: StatItemProps) {
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const [count, setCount] = useState(0);
@@ -46,7 +47,7 @@ function StatItem({ value, suffix, label, numericValue, delay }: StatItemProps) 
       className="flex flex-col items-center gap-2 py-6 sm:py-0"
     >
       <span className="text-4xl font-extrabold text-jd-red sm:text-5xl">
-        {isInView ? `${count}${suffix}` : `${value}`}
+        {isInView ? `${prefix ?? ""}${count}${suffix}` : `${prefix ?? ""}${value}`}
       </span>
       <span className="text-sm font-medium text-white/70 sm:text-base">
         {label}
@@ -56,19 +57,19 @@ function StatItem({ value, suffix, label, numericValue, delay }: StatItemProps) 
 }
 
 const stats = [
-  { value: "500+", suffix: "+", label: "Projects Completed", numericValue: 500, delay: 0 },
-  { value: "15+", suffix: "+", label: "Years Experience", numericValue: 15, delay: 0.1 },
-  { value: "24/7", suffix: "/7", label: "Emergency Support", numericValue: 24, delay: 0.2 },
-  { value: "100%", suffix: "%", label: "Safety Record", numericValue: 100, delay: 0.3 },
+  { value: "1,000+", suffix: "+", prefix: "", label: "Projects Completed", numericValue: 1000, delay: 0 },
+  { value: "22+", suffix: "+", prefix: "", label: "Years Serving SoCal", numericValue: 22, delay: 0.1 },
+  { value: "4.9\u2605", suffix: "\u2605", prefix: "4.", label: "Google Rating", numericValue: 9, delay: 0.2 },
+  { value: "375+", suffix: "+", prefix: "", label: "Five-Star Reviews", numericValue: 375, delay: 0.3 },
 ];
 
 export default function Stats() {
   return (
-    <section className="relative overflow-hidden bg-jd-black py-16 sm:py-20">
-      {/* Pattern overlay */}
+    <section id="stats" className="relative overflow-hidden bg-jd-black py-16 sm:py-20">
+      {/* Pattern overlay at 30% opacity */}
       <div className="concrete-pattern absolute inset-0 opacity-30" />
 
-      {/* Red accent line */}
+      {/* Red accent line at top */}
       <div className="absolute left-0 top-0 h-1 w-full bg-jd-red" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

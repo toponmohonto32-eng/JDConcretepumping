@@ -33,7 +33,7 @@ export default function FloatingCTA() {
             className="fixed bottom-6 right-6 z-50 hidden lg:flex"
           >
             <a
-              href="tel:01708123456"
+              href="tel:+17145550199"
               className="animate-pulse-red flex size-16 items-center justify-center rounded-full bg-jd-red shadow-xl shadow-jd-red/30 transition-transform hover:scale-110"
               aria-label="Call us"
             >
@@ -50,18 +50,18 @@ export default function FloatingCTA() {
             className="fixed bottom-0 left-0 right-0 z-50 flex lg:hidden"
           >
             <a
-              href="tel:01708123456"
+              href="tel:+17145550199"
               className="flex flex-1 items-center justify-center gap-2 bg-jd-red py-3.5 text-sm font-semibold text-white shadow-lg"
             >
               <Phone className="size-4" />
-              Call Now
+              Call (714) 555-0199
             </a>
             <button
               onClick={scrollToQuote}
               className="flex flex-1 items-center justify-center gap-2 bg-jd-black py-3.5 text-sm font-semibold text-white shadow-lg"
             >
               <MessageSquare className="size-4" />
-              Get Quote
+              Free Estimate
             </button>
           </motion.div>
         </>

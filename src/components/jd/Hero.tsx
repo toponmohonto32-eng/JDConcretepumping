@@ -3,19 +3,40 @@
 import { motion } from "framer-motion";
 import {
   Phone,
-  Clock,
+  Star,
   Shield,
   Award,
+  Clock,
+  Users,
   ArrowRight,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const trustBadges = [
-  { icon: Clock, label: "24/7 Emergency Service" },
-  { icon: Award, label: "15+ Years Experience" },
-  { icon: Shield, label: "ACPA Certified" },
-  { icon: Shield, label: "Fully Insured" },
+  { icon: Star, label: "4.9\u2605 Google Rating" },
+  { icon: Award, label: "1,000+ Projects" },
+  { icon: Shield, label: "Licensed & Insured" },
+  { icon: Clock, label: "22+ Years" },
+  { icon: Users, label: "Homeowner Trusted" },
 ];
+
+const containerVariants = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.1,
+    },
+  },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.5, ease: "easeOut" },
+  },
+};
 
 export default function Hero() {
   const scrollToQuote = () => {
@@ -34,9 +55,9 @@ export default function Hero() {
       {/* Gradient overlay */}
       <div className="hero-gradient absolute inset-0" />
 
-      {/* Decorative diagonal line */}
-      <div className="absolute -right-20 top-1/4 h-[600px] w-[600px] rounded-full bg-jd-red/5 blur-3xl" />
-      <div className="absolute -left-32 bottom-1/4 h-[400px] w-[400px] rounded-full bg-jd-red/5 blur-3xl" />
+      {/* Decorative red glow blurs */}
+      <div className="absolute -right-20 top-1/4 h-[500px] w-[500px] rounded-full bg-jd-red/10 blur-[120px]" />
+      <div className="absolute -left-32 bottom-1/3 h-[400px] w-[400px] rounded-full bg-jd-red/8 blur-[100px]" />
 
       {/* Content */}
       <div className="relative z-10 mx-auto max-w-7xl px-4 pt-20 pb-16 sm:px-6 lg:px-8">
@@ -46,10 +67,11 @@ export default function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: "easeOut" }}
-            className="mx-auto max-w-4xl text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl"
+            className="mx-auto max-w-5xl text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl"
           >
-            Professional Concrete Pumping{" "}
-            <span className="text-red-gradient">Services</span>
+            Southern California&apos;s Most{" "}
+            <span className="text-red-gradient">Trusted</span>{" "}
+            Concrete Pumping Company
           </motion.h1>
 
           {/* Subheadline */}
@@ -59,7 +81,8 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.2, ease: "easeOut" }}
             className="mx-auto mt-6 max-w-2xl text-lg text-white/70 sm:text-xl"
           >
-            London, Kent, Surrey, Essex &amp; South East England
+            Serving Orange County &amp; Los Angeles County Homeowners Since
+            2003
           </motion.p>
 
           {/* CTA Buttons */}
@@ -74,7 +97,7 @@ export default function Hero() {
               onClick={scrollToQuote}
               className="h-14 w-full rounded-lg bg-jd-red px-8 text-base font-semibold text-white shadow-lg shadow-jd-red/25 transition-all hover:bg-jd-red-dark hover:shadow-xl hover:shadow-jd-red/30 sm:w-auto sm:text-lg"
             >
-              Get a Free Quote
+              Get a Free Estimate
               <ArrowRight className="ml-2 size-5" />
             </Button>
             <Button
@@ -83,30 +106,32 @@ export default function Hero() {
               variant="outline"
               className="h-14 w-full rounded-lg border-white/30 bg-transparent px-8 text-base font-semibold text-white transition-all hover:border-white/50 hover:bg-white/10 sm:w-auto sm:text-lg"
             >
-              <a href="tel:01708123456">
+              <a href="tel:7145550199">
                 <Phone className="mr-2 size-5" />
-                Call Now: 01708 123 456
+                Call (714) 555-0199
               </a>
             </Button>
           </motion.div>
 
           {/* Trust badges */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.6, ease: "easeOut" }}
-            className="mt-16 grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-4"
+            variants={containerVariants}
+            initial="hidden"
+            animate="visible"
+            transition={{ delay: 0.6 }}
+            className="mt-16 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-5"
           >
-            {trustBadges.map((badge, i) => (
-              <div
+            {trustBadges.map((badge) => (
+              <motion.div
                 key={badge.label}
-                className="flex flex-col items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-4 backdrop-blur-sm sm:px-6"
+                variants={itemVariants}
+                className="flex flex-col items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-3 backdrop-blur-sm sm:px-5 sm:py-4"
               >
-                <badge.icon className="size-6 text-jd-red" />
+                <badge.icon className="size-5 text-jd-red sm:size-6" />
                 <span className="text-xs font-medium text-white/70 sm:text-sm">
                   {badge.label}
                 </span>
-              </div>
+              </motion.div>
             ))}
           </motion.div>
         </div>
@@ -114,7 +139,7 @@ export default function Hero() {
 
       {/* Floating phone button for mobile */}
       <a
-        href="tel:01708123456"
+        href="tel:7145550199"
         className="animate-float fixed bottom-24 right-4 z-40 flex size-14 items-center justify-center rounded-full bg-jd-red shadow-lg shadow-jd-red/30 lg:hidden"
         aria-label="Call us"
       >

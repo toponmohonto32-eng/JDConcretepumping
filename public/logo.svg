@@ -1,27 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" fill="none">
-  <!-- JD Concrete Pumping Logo -->
+  <!-- JD Concrete Pumping Logo - California Edition -->
   
-  <!-- Logo Icon - Shield shape with integrated pump arm -->
+  <!-- Logo Icon - Shield with pump arm -->
   <g transform="translate(0, 4)">
     <!-- Shield background -->
-    <path d="M36 4 L64 4 L68 12 L68 44 C68 56 52 68 50 70 C48 68 32 56 32 44 L32 12 Z" fill="#1A1A1A" stroke="#CC0000" stroke-width="2"/>
-    
-    <!-- Inner shield accent -->
-    <path d="M38 8 L62 8 L65 15 L65 43 C65 52 52 63 50 64.5 C48 63 35 52 35 43 L35 15 Z" fill="#1A1A1A"/>
-    
-    <!-- Concrete pump arm silhouette integrated into shield -->
-    <path d="M42 48 L42 32 L46 28 L58 28 L62 24 L66 24" stroke="#CC0000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    
-    <!-- Pump arm joint dots -->
-    <circle cx="42" cy="32" r="3" fill="#CC0000"/>
-    <circle cx="58" cy="28" r="2.5" fill="#CC0000"/>
-    
+    <path d="M36 4 L64 4 L68 12 L68 44 C68 56 52 68 50 70 C48 68 32 56 32 44 L32 12 Z" fill="#CC0000" stroke="#CC0000" stroke-width="1"/>
+    <!-- Inner shield -->
+    <path d="M38 9 L62 9 L65 16 L65 43 C65 52 52 63 50 64.5 C48 63 35 52 35 43 L35 16 Z" fill="#A00000"/>
+    <!-- Pump arm silhouette -->
+    <path d="M42 50 L42 34 L46 30 L58 30 L62 26 L66 26" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <!-- Joints -->
+    <circle cx="42" cy="34" r="3" fill="white"/>
+    <circle cx="58" cy="30" r="2.5" fill="white"/>
     <!-- JD Letters -->
-    <text x="50" y="22" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="16" fill="white" letter-spacing="1">JD</text>
-    
-    <!-- Concrete pour effect -->
-    <circle cx="66" cy="24" r="1.5" fill="#CC0000" opacity="0.6"/>
-    <circle cx="67" cy="27" r="1" fill="#CC0000" opacity="0.4"/>
+    <text x="50" y="24" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="16" fill="white" letter-spacing="1">JD</text>
+    <!-- Pour dots -->
+    <circle cx="66" cy="26" r="1.5" fill="white" opacity="0.6"/>
+    <circle cx="67" cy="29" r="1" fill="white" opacity="0.4"/>
   </g>
   
   <!-- Company Name -->
@@ -33,5 +28,5 @@
   <rect x="82" y="58" width="80" height="2" fill="#CC0000" rx="1"/>
   
   <!-- Tagline -->
-  <text x="82" y="72" font-family="Arial, sans-serif" font-weight="400" font-size="8" fill="#999999" letter-spacing="2">PRECISION · RELIABILITY · STRENGTH</text>
+  <text x="82" y="72" font-family="Arial, sans-serif" font-weight="400" font-size="8" fill="#999999" letter-spacing="2">ORANGE COUNTY &amp; LOS ANGELES</text>
 </svg>

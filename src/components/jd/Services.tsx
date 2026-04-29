@@ -1,32 +1,72 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpFromLine, GitBranch, Layers, Siren } from "lucide-react";
+import {
+  ArrowUpFromLine,
+  GitBranch,
+  Home,
+  Car,
+  Waves,
+  BrickWall,
+  Building2,
+  Siren,
+} from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
-const services = [
+interface Service {
+  icon: LucideIcon;
+  title: string;
+  description: string;
+}
+
+const services: Service[] = [
   {
     icon: ArrowUpFromLine,
     title: "Boom Pump Hire",
     description:
-      "Reach up to 42m. Perfect for high-rise, commercial and large-scale residential projects.",
+      "Reach up to 47 meters with our state-of-the-art boom pumps. Perfect for multi-story buildings, commercial foundations, and large-scale residential projects across OC and LA.",
   },
   {
     icon: GitBranch,
     title: "Line Pump Hire",
     description:
-      "Ideal for residential foundations, footings, and hard-to-reach areas. Flexible hose up to 150m.",
+      "Flexible hose lines up to 200+ meters for hard-to-reach areas. Ideal for backyard patios, pool decks, and residential foundations where access is limited.",
   },
   {
-    icon: Layers,
-    title: "Ground Slab Pumping",
+    icon: Home,
+    title: "Residential Foundations",
     description:
-      "Specialist ground slab and floor construction. Precision placement for warehouses and commercial floors.",
+      "Precision placement for new home foundations, additions, and ADUs. We work with your contractor to ensure perfect concrete placement every time.",
+  },
+  {
+    icon: Car,
+    title: "Driveways & Sidewalks",
+    description:
+      "Beautiful, durable concrete driveways and sidewalks. From stamped and colored finishes to standard broom finish, we handle residential paving projects of all sizes.",
+  },
+  {
+    icon: Waves,
+    title: "Patios & Pool Decks",
+    description:
+      "Transform your outdoor living space. Our pumps deliver concrete precisely to backyard patios, pool decks, and outdoor kitchens \u2014 even in tight-access areas.",
+  },
+  {
+    icon: BrickWall,
+    title: "Retaining Walls",
+    description:
+      "Engineered concrete placement for retaining walls and hardscape features. We handle both residential and commercial retaining wall projects.",
+  },
+  {
+    icon: Building2,
+    title: "Commercial Projects",
+    description:
+      "Large-scale concrete placement for warehouses, shopping centers, office buildings, and multi-family developments throughout Southern California.",
   },
   {
     icon: Siren,
-    title: "Emergency Pumping",
+    title: "Emergency Services",
     description:
-      "24/7 emergency call-out service. Rapid response for urgent concrete pumping needs across the South East.",
+      "Need concrete pumped urgently? Our 24/7 emergency service covers Orange County and Los Angeles. Rapid response for time-sensitive projects.",
   },
 ];
 
@@ -34,7 +74,7 @@ const containerVariants = {
   hidden: {},
   visible: {
     transition: {
-      staggerChildren: 0.15,
+      staggerChildren: 0.1,
     },
   },
 };
@@ -61,12 +101,12 @@ export default function Services() {
           className="text-center"
         >
           <h2 className="text-3xl font-extrabold tracking-tight text-jd-black sm:text-4xl">
-            Our Services
+            Our Concrete Pumping Services
           </h2>
           <div className="mx-auto mt-4 h-1 w-16 rounded-full bg-jd-red" />
           <p className="mx-auto mt-4 max-w-2xl text-base text-jd-grey sm:text-lg">
-            From residential foundations to commercial high-rises, we have the
-            equipment and expertise for every concrete pumping project.
+            From small residential patios to large commercial foundations, we
+            deliver precision concrete pumping for every project.
           </p>
         </motion.div>
 

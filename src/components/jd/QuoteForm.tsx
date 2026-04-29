@@ -45,10 +45,7 @@ export default function QuoteForm() {
   const [loading, setLoading] = useState(false);
   const { toast } = useToast();
 
-  const handleChange = (
-    field: keyof FormData,
-    value: string
-  ) => {
+  const handleChange = (field: keyof FormData, value: string) => {
     setForm((prev) => ({ ...prev, [field]: value }));
   };
 
@@ -66,15 +63,16 @@ export default function QuoteForm() {
       if (!res.ok) throw new Error("Failed to submit");
 
       toast({
-        title: "Quote Request Sent!",
+        title: "Estimate Request Sent!",
         description:
-          "Thank you for your enquiry. We'll get back to you within 2 hours.",
+          "We'll contact you within 1 hour during business hours.",
       });
       setForm(initialForm);
     } catch {
       toast({
         title: "Something went wrong",
-        description: "Please try again or call us directly at 01708 123 456.",
+        description:
+          "Please try again or call us directly at (714) 555-0199.",
         variant: "destructive",
       });
     } finally {
@@ -83,7 +81,7 @@ export default function QuoteForm() {
   };
 
   return (
-    <section id="quote" className="relative bg-jd-grey-lighter py-20 sm:py-28">
+    <section id="quote" className="relative bg-white py-20 sm:py-28">
       {/* Pattern overlay */}
       <div className="concrete-pattern absolute inset-0" />
 
@@ -97,12 +95,12 @@ export default function QuoteForm() {
           className="text-center"
         >
           <h2 className="text-3xl font-extrabold tracking-tight text-jd-black sm:text-4xl">
-            Get a Free Quote
+            Get Your Free Estimate
           </h2>
           <div className="mx-auto mt-4 h-1 w-16 rounded-full bg-jd-red" />
           <p className="mx-auto mt-4 max-w-2xl text-base text-jd-grey sm:text-lg">
-            Fill in the form below and we&apos;ll get back to you within 2
-            hours
+            Tell us about your project and we&apos;ll get back to you within 1
+            hour during business hours.
           </p>
         </motion.div>
 
@@ -113,13 +111,13 @@ export default function QuoteForm() {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.5, delay: 0.1 }}
           onSubmit={handleSubmit}
-          className="mx-auto mt-12 max-w-3xl rounded-2xl border border-jd-grey-light bg-white p-6 shadow-lg sm:p-8 md:p-10"
+          className="relative mx-auto mt-12 max-w-3xl overflow-hidden rounded-2xl border border-jd-grey-light bg-white p-6 shadow-lg sm:p-8 md:p-10"
         >
-          {/* Red left border accent */}
-          <div className="absolute left-0 top-0 h-full w-1 rounded-l-2xl bg-jd-red md:relative md:top-auto md:left-auto md:h-1 md:w-full md:rounded-t-2xl md:rounded-bl-none" />
+          {/* Red left accent bar */}
+          <div className="absolute left-0 top-0 h-full w-1 bg-jd-red" />
 
           <div className="grid gap-5 sm:grid-cols-2 md:gap-6">
-            {/* Full Name */}
+            {/* Row 1: Full Name + Phone */}
             <div className="space-y-2">
               <Label htmlFor="fullName">Full Name</Label>
               <Input
@@ -131,20 +129,19 @@ export default function QuoteForm() {
               />
             </div>
 
-            {/* Phone */}
             <div className="space-y-2">
               <Label htmlFor="phone">Phone Number</Label>
               <Input
                 id="phone"
                 type="tel"
-                placeholder="07xxx xxx xxx"
+                placeholder="(714) 555-0000"
                 value={form.phone}
                 onChange={(e) => handleChange("phone", e.target.value)}
                 required
               />
             </div>
 
-            {/* Email */}
+            {/* Row 2: Email + Project Location */}
             <div className="space-y-2">
               <Label htmlFor="email">Email</Label>
               <Input
@@ -157,19 +154,18 @@ export default function QuoteForm() {
               />
             </div>
 
-            {/* Location */}
             <div className="space-y-2">
               <Label htmlFor="location">Project Location</Label>
               <Input
                 id="location"
-                placeholder="e.g. Bromley, Kent"
+                placeholder="e.g. Anaheim, CA"
                 value={form.location}
                 onChange={(e) => handleChange("location", e.target.value)}
                 required
               />
             </div>
 
-            {/* Service Required */}
+            {/* Row 3: Service Required + Project Type */}
             <div className="space-y-2">
               <Label htmlFor="service">Service Required</Label>
               <Select
@@ -183,14 +179,20 @@ export default function QuoteForm() {
                 <SelectContent>
                   <SelectItem value="boom-pump">Boom Pump</SelectItem>
                   <SelectItem value="line-pump">Line Pump</SelectItem>
-                  <SelectItem value="ground-slab">Ground Slab</SelectItem>
+                  <SelectItem value="foundation">Foundation</SelectItem>
+                  <SelectItem value="driveway">Driveway</SelectItem>
+                  <SelectItem value="patio-pool-deck">
+                    Patio/Pool Deck
+                  </SelectItem>
+                  <SelectItem value="retaining-wall">
+                    Retaining Wall
+                  </SelectItem>
                   <SelectItem value="emergency">Emergency</SelectItem>
                   <SelectItem value="not-sure">Not Sure</SelectItem>
                 </SelectContent>
               </Select>
             </div>
 
-            {/* Project Type */}
             <div className="space-y-2">
               <Label htmlFor="projectType">Project Type</Label>
               <Select
@@ -202,15 +204,18 @@ export default function QuoteForm() {
                   <SelectValue placeholder="Select project type" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="residential">Residential</SelectItem>
-                  <SelectItem value="commercial">Commercial</SelectItem>
-                  <SelectItem value="industrial">Industrial</SelectItem>
+                  <SelectItem value="new-construction">
+                    New Construction
+                  </SelectItem>
+                  <SelectItem value="renovation">Renovation</SelectItem>
+                  <SelectItem value="repair">Repair</SelectItem>
+                  <SelectItem value="addition-adu">Addition/ADU</SelectItem>
                   <SelectItem value="other">Other</SelectItem>
                 </SelectContent>
               </Select>
             </div>
 
-            {/* Volume */}
+            {/* Row 4: Approximate Volume + Preferred Date */}
             <div className="space-y-2">
               <Label htmlFor="volume">Approximate Volume</Label>
               <Select
@@ -222,16 +227,16 @@ export default function QuoteForm() {
                   <SelectValue placeholder="Select volume" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="under-10">Under 10m³</SelectItem>
-                  <SelectItem value="10-25">10-25m³</SelectItem>
-                  <SelectItem value="25-50">25-50m³</SelectItem>
-                  <SelectItem value="50-100">50-100m³</SelectItem>
-                  <SelectItem value="100+">100m³+</SelectItem>
+                  <SelectItem value="under-5">Under 5 yds</SelectItem>
+                  <SelectItem value="5-10">5-10 yds</SelectItem>
+                  <SelectItem value="10-25">10-25 yds</SelectItem>
+                  <SelectItem value="25-50">25-50 yds</SelectItem>
+                  <SelectItem value="50-100">50-100 yds</SelectItem>
+                  <SelectItem value="100+">100+ yds</SelectItem>
                 </SelectContent>
               </Select>
             </div>
 
-            {/* Preferred Date */}
             <div className="space-y-2">
               <Label htmlFor="date">Preferred Date</Label>
               <Input
@@ -242,7 +247,7 @@ export default function QuoteForm() {
               />
             </div>
 
-            {/* Additional Details - full width */}
+            {/* Row 5: Additional Details - full width */}
             <div className="space-y-2 sm:col-span-2">
               <Label htmlFor="details">Additional Details</Label>
               <Textarea
@@ -269,7 +274,7 @@ export default function QuoteForm() {
               </>
             ) : (
               <>
-                Request Free Quote
+                Get Free Estimate
                 <Send className="ml-2 size-4" />
               </>
             )}

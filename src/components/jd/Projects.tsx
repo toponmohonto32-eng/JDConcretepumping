@@ -3,73 +3,92 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  Building2,
-  Home,
-  Factory,
   MapPin,
   HardHat,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 
-type ProjectType = "Commercial" | "Residential" | "Industrial";
+type ProjectType = "Residential" | "Commercial" | "Pool Deck" | "Driveway";
 
 interface Project {
   title: string;
   location: string;
   type: ProjectType;
-  icon: typeof Building2;
+  description: string;
 }
 
 const projects: Project[] = [
   {
-    title: "Canary Wharf Tower Foundation",
-    location: "London Docklands",
-    type: "Commercial",
-    icon: Building2,
-  },
-  {
-    title: "Residential Estate Development",
-    location: "Bromley, Kent",
+    title: "Custom Driveway Installation",
+    location: "Anaheim Hills, CA",
     type: "Residential",
-    icon: Home,
+    description:
+      "Stamped concrete driveway with decorative border for a 5,000 sq ft property.",
   },
   {
-    title: "Industrial Warehouse Complex",
-    location: "Essex",
-    type: "Industrial",
-    icon: Factory,
+    title: "Pool Deck & Patio",
+    location: "Irvine, CA",
+    type: "Pool Deck",
+    description:
+      "1,200 sq ft pool deck and surrounding patio with exposed aggregate finish.",
   },
   {
-    title: "School Extension Project",
-    location: "Surrey",
-    type: "Commercial",
-    icon: Building2,
-  },
-  {
-    title: "Luxury Home Foundation",
-    location: "Sevenoaks, Kent",
+    title: "New Home Foundation",
+    location: "Yorba Linda, CA",
     type: "Residential",
-    icon: Home,
+    description:
+      "Full foundation pour for custom 4,200 sq ft home including garage slab.",
   },
   {
-    title: "Retail Park Development",
-    location: "Croydon",
+    title: "Commercial Retail Center",
+    location: "Huntington Beach, CA",
     type: "Commercial",
-    icon: Building2,
+    description:
+      "Large-scale foundation and slab work for 15,000 sq ft retail complex.",
+  },
+  {
+    title: "Backyard Oasis Patio",
+    location: "Newport Beach, CA",
+    type: "Pool Deck",
+    description:
+      "Premium pool deck with colored concrete and custom scoring patterns.",
+  },
+  {
+    title: "ADU Foundation",
+    location: "Fullerton, CA",
+    type: "Residential",
+    description:
+      "Accessory Dwelling Unit foundation pour, 600 sq ft slab on grade.",
+  },
+  {
+    title: "Stamped Concrete Driveway",
+    location: "Long Beach, CA",
+    type: "Driveway",
+    description:
+      "1,800 sq ft driveway with European fan pattern and dark release agent.",
+  },
+  {
+    title: "Townhome Complex",
+    location: "Santa Ana, CA",
+    type: "Commercial",
+    description:
+      "Multi-unit foundation pours for 24-unit townhome development.",
   },
 ];
 
 const filters: Array<"All" | ProjectType> = [
   "All",
-  "Commercial",
   "Residential",
-  "Industrial",
+  "Commercial",
+  "Pool Deck",
+  "Driveway",
 ];
 
 const typeColors: Record<ProjectType, string> = {
-  Commercial: "bg-jd-red/10 text-jd-red",
-  Residential: "bg-jd-grey-light text-jd-grey-dark",
-  Industrial: "bg-jd-black/10 text-jd-black",
+  Residential: "bg-jd-red/10 text-jd-red",
+  Commercial: "bg-jd-black/10 text-jd-black",
+  "Pool Deck": "bg-jd-grey-light text-jd-grey",
+  Driveway: "bg-jd-charcoal/10 text-jd-charcoal",
 };
 
 export default function Projects() {
@@ -81,7 +100,7 @@ export default function Projects() {
       : projects.filter((p) => p.type === activeFilter);
 
   return (
-    <section id="projects" className="bg-jd-grey-lighter py-20 sm:py-28">
+    <section id="projects" className="bg-white py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section header */}
         <motion.div
@@ -96,8 +115,8 @@ export default function Projects() {
           </h2>
           <div className="mx-auto mt-4 h-1 w-16 rounded-full bg-jd-red" />
           <p className="mx-auto mt-4 max-w-2xl text-base text-jd-grey sm:text-lg">
-            Take a look at some of the projects we&apos;ve completed across
-            London and the South East.
+            Real projects from real homeowners across Orange County and Los
+            Angeles County.
           </p>
         </motion.div>
 
@@ -116,7 +135,7 @@ export default function Projects() {
               className={`rounded-full px-5 py-2 text-sm font-medium transition-all ${
                 activeFilter === filter
                   ? "bg-jd-red text-white shadow-md shadow-jd-red/20"
-                  : "bg-white text-jd-grey hover:bg-white/80 shadow-sm"
+                  : "bg-jd-grey-light text-jd-grey hover:bg-jd-grey-light/80 shadow-sm"
               }`}
             >
               {filter}
@@ -135,7 +154,7 @@ export default function Projects() {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.9 }}
                 transition={{ duration: 0.3 }}
-                className="group cursor-pointer overflow-hidden rounded-xl border border-jd-grey-light bg-white shadow-sm transition-all duration-300 hover:shadow-lg"
+                className="group cursor-pointer overflow-hidden rounded-xl border border-jd-grey-light bg-white shadow-sm transition-all duration-300 hover:scale-[1.02] hover:shadow-lg"
               >
                 {/* Image placeholder */}
                 <div className="relative flex aspect-[16/10] items-center justify-center bg-jd-grey-light">
@@ -145,7 +164,7 @@ export default function Projects() {
                   </div>
                   <div className="absolute left-3 top-3">
                     <Badge
-                      className={`${typeColors[project.type]} text-xs font-medium`}
+                      className={`${typeColors[project.type]} border-0 text-xs font-medium`}
                     >
                       {project.type}
                     </Badge>
@@ -154,13 +173,16 @@ export default function Projects() {
 
                 {/* Card content */}
                 <div className="p-5">
-                  <h3 className="text-base font-bold text-jd-black group-hover:text-jd-red transition-colors">
+                  <h3 className="text-base font-bold text-jd-black transition-colors group-hover:text-jd-red">
                     {project.title}
                   </h3>
                   <div className="mt-2 flex items-center gap-1.5 text-sm text-jd-grey">
-                    <MapPin className="size-3.5" />
+                    <MapPin className="size-3.5 shrink-0" />
                     {project.location}
                   </div>
+                  <p className="mt-2 text-sm leading-relaxed text-jd-grey-dark">
+                    {project.description}
+                  </p>
                 </div>
               </motion.div>
             ))}

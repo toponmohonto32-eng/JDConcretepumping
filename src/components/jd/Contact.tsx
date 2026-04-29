@@ -7,26 +7,31 @@ const contactInfo = [
   {
     icon: Phone,
     label: "Phone",
-    value: "01708 123 456",
-    href: "tel:01708123456",
+    value: "(714) 555-0199",
+    href: "tel:+17145550199",
+    accent: true,
   },
   {
     icon: Mail,
     label: "Email",
-    value: "info@jdconcretepumping.co.uk",
-    href: "mailto:info@jdconcretepumping.co.uk",
+    value: "info@jdconcretepumping.com",
+    href: "mailto:info@jdconcretepumping.com",
+    accent: false,
   },
   {
     icon: MapPin,
     label: "Address",
-    value: "Unit 12, Industrial Estate,\nRainham, Essex RM13 9XX",
+    value: "1240 E. Orangethorpe Ave, Unit C\nFullerton, CA 92831",
     href: null,
+    accent: false,
   },
   {
     icon: Clock,
     label: "Hours",
-    value: "Mon-Fri: 7am-6pm\nSat: 8am-2pm\nSun: Emergency Only",
+    value:
+      "Mon-Fri: 7am-6pm\nSat: 8am-3pm\nSun: Emergency Only",
     href: null,
+    accent: false,
   },
 ];
 
@@ -45,16 +50,13 @@ export default function Contact() {
           <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
             Get In Touch
           </h2>
+          {/* Red underline accent */}
           <div className="mx-auto mt-4 h-1 w-16 rounded-full bg-jd-red" />
-          <p className="mx-auto mt-4 max-w-2xl text-base text-white/60 sm:text-lg">
-            Ready to discuss your project? Contact us today for a free
-            consultation and quote.
-          </p>
         </motion.div>
 
         {/* Content grid */}
         <div className="mt-14 grid gap-10 lg:grid-cols-2">
-          {/* Contact info cards */}
+          {/* Contact info cards - 2x2 grid */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -65,10 +67,16 @@ export default function Contact() {
             {contactInfo.map((item) => (
               <div
                 key={item.label}
-                className="rounded-xl border border-white/10 bg-white/5 p-5 backdrop-blur-sm"
+                className="rounded-xl border border-white/10 bg-white/5 p-5 backdrop-blur-sm transition-colors duration-200 hover:border-white/20"
               >
-                <div className="flex size-11 items-center justify-center rounded-lg bg-jd-red/15">
-                  <item.icon className="size-5 text-jd-red" />
+                <div
+                  className={`flex size-11 items-center justify-center rounded-lg ${
+                    item.accent
+                      ? "bg-jd-red text-white"
+                      : "bg-jd-red/15 text-jd-red"
+                  }`}
+                >
+                  <item.icon className="size-5" />
                 </div>
                 <h3 className="mt-4 text-sm font-semibold text-white">
                   {item.label}
@@ -98,16 +106,16 @@ export default function Contact() {
             className="flex flex-col items-center justify-center rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm"
           >
             <MapPin className="size-16 text-jd-red/40" />
-            <p className="mt-4 text-lg font-semibold text-white">
-              Find Us on the Map
+            <p className="mt-4 text-xl font-semibold text-white">
+              Find Us in Fullerton, CA
             </p>
             <p className="mt-1 text-center text-sm text-white/50">
-              Unit 12, Industrial Estate
+              1240 E. Orangethorpe Ave, Unit C
               <br />
-              Rainham, Essex RM13 9XX
+              Fullerton, CA 92831
             </p>
             <a
-              href="https://maps.google.com/?q=RM13+9XX"
+              href="https://maps.google.com/?q=92831"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 rounded-lg border border-white/20 bg-white/10 px-5 py-2.5 text-sm font-medium text-white transition-all hover:bg-white/20"
