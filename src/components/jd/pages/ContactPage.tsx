@@ -236,7 +236,7 @@ export default function ContactPage() {
       </section>
 
       {/* ===== QUOTE FORM ===== */}
-      <section className="bg-jd-grey-lighter py-16 sm:py-24">
+      <section id="quote-form" className="bg-jd-grey-lighter py-16 sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -552,7 +552,7 @@ export default function ContactPage() {
               </Button>
               <Button
                 size="lg"
-                onClick={() => navigate("contact")}
+                onClick={() => document.getElementById("quote-form")?.scrollIntoView({ behavior: "smooth" })}
                 variant="outline"
                 className="h-14 w-full rounded-lg border-white/30 bg-transparent px-8 text-base font-semibold text-white hover:border-white/50 hover:bg-white/10 sm:w-auto sm:text-lg"
               >

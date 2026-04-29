@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import { Menu, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -60,7 +59,6 @@ export default function Navbar() {
             width={144}
             height={40}
             className="h-9 w-36 sm:h-10 sm:w-auto"
-            priority
           />
         </button>
 
@@ -120,9 +118,10 @@ export default function Navbar() {
                   <div className="flex items-center gap-2">
                     <Image
                       src="/logo-icon.svg"
-                      alt="JD"
+                      alt="JD Concrete Pumping"
                       width={32}
                       height={32}
+                      className="rounded"
                     />
                     <span className="text-lg font-bold">JD Concrete Pumping</span>
                   </div>

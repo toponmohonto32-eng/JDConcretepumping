@@ -16,10 +16,10 @@ export async function POST(request: NextRequest) {
       details,
     } = body;
 
-    // Basic validation
-    if (!fullName || !phone || !email || !location || !service || !projectType) {
+    // Basic validation - only require core contact fields
+    if (!fullName || !phone || !email || !location) {
       return NextResponse.json(
-        { error: "Missing required fields" },
+        { error: "Missing required fields. Please provide your name, phone, email, and project location." },
         { status: 400 }
       );
     }
