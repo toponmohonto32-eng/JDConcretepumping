@@ -46,7 +46,9 @@ export default function Navbar() {
       animate={{ y: 0 }}
       transition={{ duration: 0.5, ease: "easeOut" }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-jd-black/95 backdrop-blur-md shadow-lg" : "bg-transparent"
+        scrolled
+          ? "bg-jd-black/97 backdrop-blur-lg shadow-lg shadow-black/20 border-b border-white/5"
+          : "bg-gradient-to-b from-jd-black/80 via-jd-black/40 to-transparent"
       }`}
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -55,20 +57,20 @@ export default function Navbar() {
           <img
             src="/logo.svg"
             alt="JD Concrete Pumping"
-            className="h-10 w-auto sm:h-11"
+            className="h-9 w-auto sm:h-10 lg:h-11"
           />
         </button>
 
         {/* Desktop Nav */}
-        <div className="hidden items-center gap-7 xl:flex">
+        <div className="hidden items-center gap-8 lg:flex">
           {navLinks.map((link) => (
             <button
               key={link.page}
               onClick={() => handleNav(link.page)}
-              className={`text-sm font-medium transition-colors ${
+              className={`relative text-[13px] font-semibold uppercase tracking-wide transition-colors ${
                 currentPage === link.page
-                  ? "text-jd-red"
-                  : "text-white/80 hover:text-white"
+                  ? "text-jd-red after:absolute after:-bottom-1 after:left-0 after:h-[2px] after:w-full after:bg-jd-red after:rounded-full"
+                  : "text-white/75 hover:text-white"
               }`}
             >
               {link.label}
@@ -77,10 +79,10 @@ export default function Navbar() {
         </div>
 
         {/* Desktop CTA + Phone */}
-        <div className="hidden items-center gap-4 xl:flex">
+        <div className="hidden items-center gap-4 lg:flex">
           <a
             href="tel:+16269267987"
-            className="flex items-center gap-2 text-sm font-medium text-white/80 transition-colors hover:text-white"
+            className="flex items-center gap-2 text-sm font-semibold text-white/80 transition-colors hover:text-jd-red"
           >
             <Phone className="size-4" />
             (626) 926-7987
@@ -94,7 +96,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile: Phone + Hamburger */}
-        <div className="flex items-center gap-3 xl:hidden">
+        <div className="flex items-center gap-3 lg:hidden">
           <a
             href="tel:+16269267987"
             className="flex items-center gap-1.5 text-sm font-medium text-white/90"
@@ -103,6 +105,7 @@ export default function Navbar() {
             <span className="hidden sm:inline">(626) 926-7987</span>
           </a>
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
+          {/* Mobile menu - also show on lg breakpoint as backup */}
             <button
               className="flex size-10 items-center justify-center rounded-md text-white hover:bg-white/10"
               aria-label="Open menu"

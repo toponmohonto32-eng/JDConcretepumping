@@ -30,8 +30,11 @@ export const BRAND = {
   },
   colors: {
     red: "#CC0000",
-    redDark: "#A00000",
-    redLight: "#FF1A1A",
+    redDark: "#990000",
+    redLight: "#FF2222",
+    silver: "#B0B0B0",
+    silverLight: "#D0D0D0",
+    silverDark: "#808080",
     black: "#1A1A1A",
     charcoal: "#2D2D2D",
     greyDark: "#555555",

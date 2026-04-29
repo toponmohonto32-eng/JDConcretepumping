@@ -1,29 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 60" width="340" height="60">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 80" width="400" height="80">
   <defs>
-    <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#E01515"/>
-      <stop offset="100%" stop-color="#990000"/>
+    <!-- Red gradient for J and accents -->
+    <linearGradient id="jdRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E81717"/>
+      <stop offset="100%" stop-color="#A00000"/>
     </linearGradient>
-    <linearGradient id="armGrad" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFB800"/>
-      <stop offset="100%" stop-color="#FFD54F"/>
+    <!-- Silver/chrome gradient for D -->
+    <linearGradient id="silverChrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D0D0D0"/>
+      <stop offset="30%" stop-color="#A8A8A8"/>
+      <stop offset="50%" stop-color="#E0E0E0"/>
+      <stop offset="70%" stop-color="#909090"/>
+      <stop offset="100%" stop-color="#B8B8B8"/>
     </linearGradient>
+    <!-- Pump arm gold gradient -->
+    <linearGradient id="pumpArm" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#CC0000"/>
+      <stop offset="50%" stop-color="#FF3333"/>
+      <stop offset="100%" stop-color="#CC0000"/>
+    </linearGradient>
+    <!-- CONCRETE text gradient -->
+    <linearGradient id="concreteText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C0C0C0"/>
+      <stop offset="50%" stop-color="#A0A0A0"/>
+      <stop offset="100%" stop-color="#808080"/>
+    </linearGradient>
+    <!-- Drop shadow -->
+    <filter id="shadow1" x="-5%" y="-5%" width="120%" height="130%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+    <!-- Inner shadow for 3D effect -->
+    <filter id="innerShadow">
+      <feOffset dx="0" dy="1"/>
+      <feGaussianBlur stdDeviation="0.5"/>
+      <feComposite operator="out" in="SourceGraphic"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/>
+      <feBlend in="SourceGraphic"/>
+    </filter>
   </defs>
-  <!-- Shield icon -->
-  <g transform="translate(2,2)">
-    <path d="M 2,2 L 42,2 L 42,23 Q 42,42 22,44 Q 2,42 2,23 Z" fill="url(#shieldGrad)" />
-    <path d="M 14,34 L 14,28 L 18,22 L 26,16 L 32,10 L 36,7"
-          fill="none" stroke="url(#armGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="36" cy="7" r="2" fill="#FFD54F"/>
-    <rect x="11" y="32" width="6" height="3" rx="1" fill="#FFFFFF" opacity="0.9"/>
-    <text x="22" y="30" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF" letter-spacing="1.5">JD</text>
+
+  <!-- === JD MONOGRAM === -->
+  <g filter="url(#shadow1)">
+    <!-- J letter (red) with 3D bevel -->
+    <g>
+      <!-- J shadow/3D layer -->
+      <text x="12" y="52" font-family="Arial Black, Impact, sans-serif" font-size="50" font-weight="900" fill="#800000" letter-spacing="2" opacity="0.3" dx="1.5" dy="1.5">J</text>
+      <!-- J main -->
+      <text x="12" y="52" font-family="Arial Black, Impact, sans-serif" font-size="50" font-weight="900" fill="url(#jdRed)" letter-spacing="2">J</text>
+      <!-- J highlight -->
+      <text x="12" y="52" font-family="Arial Black, Impact, sans-serif" font-size="50" font-weight="900" fill="url(#jdRed)" letter-spacing="2" opacity="0.6" clip-path="inset(0 0 60% 0)">J</text>
+    </g>
+
+    <!-- D letter (silver/chrome) with 3D bevel -->
+    <g>
+      <!-- D shadow/3D layer -->
+      <text x="42" y="52" font-family="Arial Black, Impact, sans-serif" font-size="50" font-weight="900" fill="#606060" letter-spacing="2" dx="1.5" dy="1.5" opacity="0.3">D</text>
+      <!-- D main -->
+      <text x="42" y="52" font-family="Arial Black, Impact, sans-serif" font-size="50" font-weight="900" fill="url(#silverChrome)" letter-spacing="2">D</text>
+      <!-- D top highlight -->
+      <text x="42" y="52" font-family="Arial Black, Impact, sans-serif" font-size="50" font-weight="900" fill="#E8E8E8" letter-spacing="2" opacity="0.4" clip-path="inset(0 0 70% 0)">D</text>
+    </g>
   </g>
-  <!-- Company Name -->
-  <text x="52" y="20" font-family="Arial Black, Impact, sans-serif" font-size="24" font-weight="900" fill="#1A1A1A" letter-spacing="2">JD</text>
-  <text x="52" y="37" font-family="Arial, Helvetica Neue, sans-serif" font-size="16" font-weight="800" fill="#CC0000" letter-spacing="1.5">CONCRETE</text>
-  <text x="52" y="50" font-family="Arial, Helvetica Neue, sans-serif" font-size="12" font-weight="700" fill="#555555" letter-spacing="5">PUMPING</text>
-  <!-- Red accent line -->
-  <rect x="52" y="52" width="70" height="2" rx="1" fill="#CC0000"/>
-  <!-- Tagline -->
-  <text x="52" y="59" font-family="Arial, Helvetica Neue, sans-serif" font-size="5.5" fill="#999999" letter-spacing="1">PRECISION · POWER · PERFORMANCE</text>
+
+  <!-- === CONCRETE PUMP ARM extending from D === -->
+  <g filter="url(#shadow1)">
+    <!-- Main arm segments -->
+    <path d="M 88,42 L 100,30 L 120,18 L 140,12 L 155,8"
+          fill="none" stroke="url(#pumpArm)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Arm joint highlights -->
+    <circle cx="100" cy="30" r="3" fill="#FF4444" stroke="#A00000" stroke-width="1"/>
+    <circle cx="120" cy="18" r="3" fill="#FF4444" stroke="#A00000" stroke-width="1"/>
+    <circle cx="140" cy="12" r="2.5" fill="#FF4444" stroke="#A00000" stroke-width="1"/>
+    <!-- Nozzle at end -->
+    <circle cx="155" cy="8" r="3.5" fill="#CC0000" stroke="#A00000" stroke-width="1.5"/>
+    <circle cx="155" cy="8" r="1.5" fill="#FF6666"/>
+    <!-- Motion/swoosh lines -->
+    <path d="M 90,38 Q 105,35 115,22" fill="none" stroke="#FF4444" stroke-width="1.5" opacity="0.3" stroke-linecap="round"/>
+    <path d="M 92,44 Q 112,38 125,20" fill="none" stroke="#AAAAAA" stroke-width="1" opacity="0.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- === TEXT: CONCRETE (metallic silver) === -->
+  <g filter="url(#shadow1)">
+    <text x="8" y="62" font-family="Arial, Helvetica Neue, sans-serif" font-size="20" font-weight="800" fill="url(#concreteText)" letter-spacing="3">CONCRETE</text>
+  </g>
+
+  <!-- === TEXT: PUMPING (red with banner lines) === -->
+  <!-- Left banner line -->
+  <line x1="2" y1="72" x2="75" y2="72" stroke="#CC0000" stroke-width="2"/>
+  <!-- PUMPING text -->
+  <text x="8" y="77" font-family="Arial, Helvetica Neue, sans-serif" font-size="13" font-weight="700" fill="#CC0000" letter-spacing="5">PUMPING</text>
+  <!-- Right banner line -->
+  <line x1="125" y1="72" x2="170" y2="72" stroke="#CC0000" stroke-width="2"/>
+
+  <!-- === TAGLINE === -->
+  <text x="10" y="84" font-family="Arial, Helvetica Neue, sans-serif" font-size="6.5" fill="#999999" letter-spacing="1.2">PRECISION<tspan fill="#CC0000" font-weight="700">. POWER</tspan>. PERFORMANCE.</text>
 </svg>

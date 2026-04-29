@@ -51,8 +51,11 @@
 
   /* Custom brand colors */
   --color-jd-red: #CC0000;
-  --color-jd-red-dark: #A00000;
-  --color-jd-red-light: #FF1A1A;
+  --color-jd-red-dark: #990000;
+  --color-jd-red-light: #FF2222;
+  --color-jd-silver: #B0B0B0;
+  --color-jd-silver-light: #D0D0D0;
+  --color-jd-silver-dark: #808080;
   --color-jd-black: #1A1A1A;
   --color-jd-charcoal: #2D2D2D;
   --color-jd-grey-dark: #555555;

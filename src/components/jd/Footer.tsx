@@ -27,9 +27,9 @@ export default function Footer() {
           <div className="sm:col-span-2 lg:col-span-1">
             <button onClick={goHome} className="inline-block">
               <img
-                src="/logo.svg"
+                src="/logo-icon.svg"
                 alt="JD Concrete Pumping"
-                className="h-10 w-auto brightness-0 invert"
+                className="h-10 w-10"
               />
             </button>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/50">
