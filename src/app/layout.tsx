@@ -70,6 +70,54 @@ export default function RootLayout({
       >
         {children}
         <Toaster />
+
+        {/* JSON-LD Structured Data for Local Business SEO */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "LocalBusiness",
+              name: "JD Concrete Pumping, Inc.",
+              image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80",
+              url: "https://www.jdconcretepumping.com",
+              telephone: "+1-626-926-7987",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "1240 E. Orangethorpe Ave, Unit C",
+                addressLocality: "Fullerton",
+                addressRegion: "CA",
+                postalCode: "92831",
+                addressCountry: "US",
+              },
+              geo: {
+                "@type": "GeoCoordinates",
+                latitude: 33.8704,
+                longitude: -117.9242,
+              },
+              openingHoursSpecification: [
+                {
+                  "@type": "OpeningHoursSpecification",
+                  dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                  opens: "07:00",
+                  closes: "18:00",
+                },
+                {
+                  "@type": "OpeningHoursSpecification",
+                  dayOfWeek: "Saturday",
+                  opens: "08:00",
+                  closes: "15:00",
+                },
+              ],
+              priceRange: "$$$",
+              aggregateRating: {
+                "@type": "AggregateRating",
+                ratingValue: "4.9",
+                reviewCount: "375",
+              },
+            }),
+          }}
+        />
       </body>
     </html>
   );

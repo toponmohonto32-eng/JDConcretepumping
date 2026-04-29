@@ -30,11 +30,14 @@ export default function AppRouter() {
   const currentPage = useNavStore((s) => s.currentPage);
   const PageComponent = pageComponents[currentPage] || HomePage;
 
+  // Use a key based on currentPage so React mounts fresh on navigation.
+  // This gives natural mount animations from framer-motion while avoiding
+  // the stale closure / setState-in-effect issue.
   return (
     <div className="flex min-h-screen flex-col">
       <Navbar />
       <main className="flex-1">
-        <PageComponent />
+        <PageComponent key={currentPage} />
       </main>
       <Footer />
       <FloatingCTA />

@@ -86,7 +86,23 @@ export default function ContactPage() {
         body: JSON.stringify(formData),
       });
 
-      if (!res.ok) throw new Error("Request failed");
+      if (!res.ok) {
+        let errorMessage = "Please try again or call us directly at (626) 926-7987.";
+        try {
+          const errorData = await res.json();
+          if (errorData.error) {
+            errorMessage = errorData.error;
+          }
+        } catch {
+          // response body wasn't JSON
+        }
+        toast({
+          title: res.status === 429 ? "Rate Limited" : "Submission Failed",
+          description: errorMessage,
+          variant: "destructive",
+        });
+        return;
+      }
 
       toast({
         title: "Estimate Request Sent!",
@@ -97,9 +113,9 @@ export default function ContactPage() {
       setFormData(initialFormData);
     } catch {
       toast({
-        title: "Something went wrong",
+        title: "Network Error",
         description:
-          "Please try again or call us directly at (626) 926-7987.",
+          "Please check your connection and try again, or call us at (626) 926-7987.",
         variant: "destructive",
       });
     } finally {

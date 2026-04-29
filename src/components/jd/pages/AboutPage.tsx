@@ -221,7 +221,7 @@ export default function AboutPage() {
 
   /* ================================================================ */
   return (
-    <main className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white">
       {/* ============================================================ */}
       {/*  1. HERO SECTION                                             */}
       {/* ============================================================ */}
@@ -868,6 +868,6 @@ export default function AboutPage() {
           </motion.div>
         </Container>
       </section>
-    </main>
+    </div>
   );
 }
