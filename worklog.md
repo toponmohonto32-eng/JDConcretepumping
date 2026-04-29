@@ -92,3 +92,38 @@ Stage Summary:
 - Fully responsive mobile-first design
 - All California content: OC/LA focus, homeowner-trusted messaging
 - Brand colors (Red #CC0000, Black #1A1A1A, Grey #888888, White) consistent throughout
+
+---
+Task ID: 5
+Agent: Main Agent
+Task: Competitor Research (Royal Pumping + ABC Concrete) and Full Site Rebuild with Separate Pages
+
+Work Log:
+- Researched royalpumpingandjetting.com — grease trap/plumbing company (not concrete), but good UX patterns: "How does it work?" 3-step, "Why Choose Us?" core values, "Satisfaction First" section
+- Researched abconcretepumpservice.com — direct competitor. Key insights: Ready Mix Concrete Delivery + Concrete Pumping as dual services, owner-supervised estimates, free phone consultation, since 2004, 6 employees, 5.0 rating, serves OC + LA + Riverside, simple nav
+- Created Zustand store (src/lib/store.ts) for SPA navigation with PageSlug type
+- Built 9 main page components in src/components/jd/pages/:
+  - HomePage (hero, services grid, stats bar, recent projects, about teaser, CTA)
+  - ServicesPage (9 services with equipment section)
+  - ServiceDetailPage (9 service detail pages with full content: descriptions, features, specs, perfect-for, FAQ)
+  - AboutPage (story, stats, mission/vision, what sets apart, community trust)
+  - ProcessPage (6 detailed steps with tips, what to expect section)
+  - ProjectsPage (8 projects with filter tabs)
+  - ProjectDetailPage (8 project detail pages with challenge/solution/result)
+  - AreasPage (OC 25 cities, LA 34 cities, coverage details)
+  - ContactPage (contact info, full quote form, map section)
+- Added "Ready Mix Concrete Delivery" as new 9th service based on ABC competitor research
+- Updated phone number to (626) 926-7987 across all new pages
+- Rewrote page.tsx as SPA router mapping PageSlug to components
+- Rewrote Navbar.tsx with page navigation, active states, correct phone
+- Rewrote Footer.tsx with page navigation links, correct phone
+- Rewrote FloatingCTA.tsx with correct phone
+- Updated layout.tsx metadata with new phone and Ready Mix keywords
+- Clean lint, successful compilation (GET / 200 in ~2.6s first load, ~70ms cached)
+
+Stage Summary:
+- Complete SPA with 9 main pages + 9 service detail pages + 8 project detail pages = 26 page views
+- Phone updated to +1-626-926-7987 globally
+- New service "Ready Mix Concrete Delivery" added (inspired by ABC competitor)
+- Zero lint errors, zero compilation errors
+- All page components use consistent brand styling (jd-red, jd-black, jd-grey family)
