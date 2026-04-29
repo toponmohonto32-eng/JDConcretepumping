@@ -354,7 +354,7 @@ export default function ServicesPage() {
               "All trucks inspected daily before dispatch",
               "Certified ACPA operators on every job",
               "Backup equipment available on standby",
-            ].item((text) => (
+            ].map((text) => (
               <div key={text} className="flex items-center gap-3">
                 <CheckCircle2 className="size-5 shrink-0 text-jd-red" />
                 <span className="text-sm font-medium text-white/80">
