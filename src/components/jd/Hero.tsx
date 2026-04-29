@@ -106,9 +106,9 @@ export default function Hero() {
               variant="outline"
               className="h-14 w-full rounded-lg border-white/30 bg-transparent px-8 text-base font-semibold text-white transition-all hover:border-white/50 hover:bg-white/10 sm:w-auto sm:text-lg"
             >
-              <a href="tel:7145550199">
+              <a href="tel:+16269267987">
                 <Phone className="mr-2 size-5" />
-                Call (714) 555-0199
+                Call (626) 926-7987
               </a>
             </Button>
           </motion.div>
@@ -139,7 +139,7 @@ export default function Hero() {
 
       {/* Floating phone button for mobile */}
       <a
-        href="tel:7145550199"
+        href="tel:+16269267987"
         className="animate-float fixed bottom-24 right-4 z-40 flex size-14 items-center justify-center rounded-full bg-jd-red shadow-lg shadow-jd-red/30 lg:hidden"
         aria-label="Call us"
       >

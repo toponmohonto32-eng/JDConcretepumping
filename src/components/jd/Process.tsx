@@ -7,7 +7,7 @@ const steps = [
     number: 1,
     title: "Free Consultation",
     description:
-      "Call us at (714) 555-0199 or fill out our online form. Tell us about your project \u2014 no commitment required.",
+      "Call us at (626) 926-7987 or fill out our online form. Tell us about your project — no commitment required.",
   },
   {
     number: 2,

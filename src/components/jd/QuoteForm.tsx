@@ -72,7 +72,7 @@ export default function QuoteForm() {
       toast({
         title: "Something went wrong",
         description:
-          "Please try again or call us directly at (714) 555-0199.",
+          "Please try again or call us directly at (626) 926-7987.",
         variant: "destructive",
       });
     } finally {
@@ -134,7 +134,7 @@ export default function QuoteForm() {
               <Input
                 id="phone"
                 type="tel"
-                placeholder="(714) 555-0000"
+                placeholder="(626) 926-0000"
                 value={form.phone}
                 onChange={(e) => handleChange("phone", e.target.value)}
                 required

@@ -70,7 +70,7 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-jd-black">
         <div className="absolute inset-0">
-          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80" alt="Concrete pumping truck" className="h-full w-full object-cover" priority />
+          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80" alt="Concrete pumping truck" className="h-full w-full object-cover" />
         </div>
         <div className="concrete-pattern absolute inset-0" />
         <div className="hero-gradient absolute inset-0" />

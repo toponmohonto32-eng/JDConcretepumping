@@ -7,8 +7,8 @@ const contactInfo = [
   {
     icon: Phone,
     label: "Phone",
-    value: "(714) 555-0199",
-    href: "tel:+17145550199",
+    value: "(626) 926-7987",
+    href: "tel:+16269267987",
     accent: true,
   },
   {
