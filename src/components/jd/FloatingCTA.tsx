@@ -25,7 +25,7 @@ export default function FloatingCTA() {
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0, opacity: 0 }}
             transition={{ duration: 0.3, ease: "easeOut" }}
-            className="fixed bottom-6 right-6 z-50 hidden lg:flex"
+            className="fixed bottom-6 left-6 z-50 hidden lg:flex"
           >
             <a
               href="tel:+16269267987"

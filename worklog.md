@@ -278,3 +278,40 @@ Stage Summary:
 - Google Maps iframe embed replaces placeholder map on Contact page
 - All CTA background images at subtle opacity (10-20%) for professional appearance
 - Zero lint errors, dev server confirmed working
+
+---
+Task ID: 15
+Agent: Main Agent
+Task: Add AI chatbot guide bot and verify preview
+
+Work Log:
+- Read all project files to understand current state (page.tsx, layout.tsx, brand.ts, globals.css, all page components, Navbar, Footer, FloatingCTA)
+- Invoked LLM skill for z-ai-web-dev-sdk usage patterns
+- Created /src/app/api/chat/route.ts - backend API with:
+  - Comprehensive JD Concrete Pumping knowledge base (company info, services, service area, pricing guidance)
+  - Professional personality guidelines for the "JD" assistant persona
+  - Multi-turn conversation support with in-memory session storage
+  - Message history trimming (max 20 messages) to prevent token overflow
+  - Error handling and rate limiting considerations
+  - DELETE endpoint for clearing conversations
+- Created /src/components/jd/ChatBot.tsx - frontend chatbot widget with:
+  - Animated open/close with Framer Motion
+  - Message bubbles with user/assistant avatars and timestamps
+  - Typing indicator animation (bouncing dots)
+  - Quick action buttons for common questions
+  - Phone number link and "Get a Free Estimate" CTA
+  - Clear chat functionality
+  - Mobile-responsive design (380x520 mobile, 400x560 desktop)
+  - Green "online" indicator on toggle button
+  - Proper z-index layering (z-60 above FloatingCTA z-50)
+- Updated page.tsx to import and render ChatBot component
+- Updated FloatingCTA.tsx to move desktop call button to bottom-left (prevents overlap with chatbot)
+- Verified dev server running (200 OK responses)
+- ESLint: 0 errors, 0 warnings
+
+Stage Summary:
+- AI chatbot "JD Assistant" fully functional with company knowledge
+- Backend API at /api/chat using z-ai-web-dev-sdk
+- Chat widget positioned bottom-right, call button moved to bottom-left on desktop
+- Quick action buttons help first-time visitors get started
+- All code passes lint, dev server confirmed working

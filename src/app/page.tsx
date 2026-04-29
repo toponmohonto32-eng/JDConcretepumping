@@ -4,6 +4,7 @@ import { useNavStore, type PageSlug } from "@/lib/store";
 import Navbar from "@/components/jd/Navbar";
 import Footer from "@/components/jd/Footer";
 import FloatingCTA from "@/components/jd/FloatingCTA";
+import ChatBot from "@/components/jd/ChatBot";
 import HomePage from "@/components/jd/pages/HomePage";
 import ServicesPage from "@/components/jd/pages/ServicesPage";
 import ServiceDetailPage from "@/components/jd/pages/ServiceDetailPage";
@@ -41,6 +42,7 @@ export default function AppRouter() {
       </main>
       <Footer />
       <FloatingCTA />
+      <ChatBot />
     </div>
   );
 }
