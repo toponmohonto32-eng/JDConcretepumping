@@ -146,7 +146,7 @@ const typeColors: Record<string, string> = {
 };
 
 const projectImages: Record<string, string> = {
-  "custom-driveway-installation": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1200&q=80",
+  "custom-driveway-installation": "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=1200&q=80",
   "pool-deck-patio": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80",
   "new-home-foundation": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1200&q=80",
   "commercial-retail-center": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1200&q=80",

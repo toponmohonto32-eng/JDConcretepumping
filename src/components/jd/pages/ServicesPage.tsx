@@ -145,9 +145,9 @@ const serviceImages: Record<string, string> = {
   "ready-mix-concrete": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80",
   "line-pump-hire": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80",
   "residential-foundations": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80",
-  "driveways-sidewalks": "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80",
+  "driveways-sidewalks": "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=600&q=80",
   "patios-pool-decks": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
-  "retaining-walls": "https://images.unsplash.com/photo-1590644365607-1c5a0a1e9b9c?w=600&q=80",
+  "retaining-walls": "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=80",
   "commercial-projects": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80",
   "emergency-services": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80",
 };

@@ -1,148 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 60" width="280" height="60">
   <defs>
-    <linearGradient id="shieldOuter" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#E00000"/>
-      <stop offset="50%" stop-color="#CC0000"/>
-      <stop offset="100%" stop-color="#AA0000"/>
-    </linearGradient>
-    <linearGradient id="shieldInner" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#B80000"/>
-      <stop offset="100%" stop-color="#900000"/>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DD1111"/>
+      <stop offset="100%" stop-color="#BB0000"/>
     </linearGradient>
   </defs>
 
-  <!-- ===== SHIELD ICON ===== -->
-  <g transform="translate(0, 3)">
-    <!-- Outer shield -->
-    <path d="
-      M 12 5
-      L 60 5
-      Q 66 5 66 11
-      L 66 43
-      C 66 60 52 69 36 75
-      C 20 69 6 60 6 43
-      L 6 11
-      Q 6 5 12 5
-      Z" fill="url(#shieldOuter)"/>
+  <!-- Shield -->
+  <path d="M 4,3 L 50,3 L 50,33 Q 50,54 27,57 Q 4,54 4,33 Z" fill="url(#shieldGrad)"/>
 
-    <!-- Inner shield -->
-    <path d="
-      M 14.5 9.5
-      L 57.5 9.5
-      Q 62 9.5 62 14
-      L 62 42
-      C 62 56 51 64 36 70
-      C 21 64 10 56 10 42
-      L 10 14
-      Q 10 9.5 14.5 9.5
-      Z" fill="url(#shieldInner)"/>
+  <!-- Pump arm outline (subtle, behind JD) -->
+  <path d="M 24,46 L 24,38 L 30,28 L 39,20 L 44,14"
+        fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.18"/>
 
-    <!-- Subtle top highlight -->
-    <path d="
-      M 14.5 9.5
-      L 57.5 9.5
-      Q 62 9.5 62 14
-      L 62 24
-      L 10 24
-      L 10 14
-      Q 10 9.5 14.5 9.5
-      Z" fill="white" opacity="0.06"/>
+  <!-- Small base platform for pump arm -->
+  <rect x="20" y="45" width="10" height="3" rx="1" fill="#FFFFFF" opacity="0.12"/>
 
-    <!-- Inner border accent -->
-    <path d="
-      M 14.5 9.5
-      L 57.5 9.5
-      Q 62 9.5 62 14
-      L 62 42
-      C 62 56 51 64 36 70
-      C 21 64 10 56 10 42
-      L 10 14
-      Q 10 9.5 14.5 9.5
-      Z" fill="none" stroke="white" stroke-width="0.5" opacity="0.12"/>
+  <!-- JD text inside shield -->
+  <text x="27" y="34" text-anchor="middle" font-family="Arial,Helvetica Neue,sans-serif" font-size="18" font-weight="900" fill="#FFFFFF" letter-spacing="1">JD</text>
 
-    <!-- Concrete pump boom arm -->
-    <g opacity="0.88">
-      <!-- Main boom segments -->
-      <path d="
-        M 22 60
-        L 22 46
-        L 30 40
-        L 48 40
-        L 55 29
-      " stroke="white" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- RIGHT SIDE: Typography Block -->
+  <text x="60" y="21" font-family="Arial,Helvetica Neue,sans-serif" font-size="26" font-weight="900" fill="#1A1A1A" letter-spacing="1">JD</text>
+  <text x="60" y="36" font-family="Arial,Helvetica Neue,sans-serif" font-size="19" font-weight="800" fill="#CC0000" letter-spacing="0.5">CONCRETE</text>
+  <text x="60" y="48" font-family="Arial,Helvetica Neue,sans-serif" font-size="14" font-weight="700" fill="#555555" letter-spacing="5">PUMPING</text>
 
-      <!-- Boom joint circles -->
-      <circle cx="22" cy="46" r="3" fill="white"/>
-      <circle cx="48" cy="40" r="2.5" fill="white"/>
-
-      <!-- Nozzle end -->
-      <circle cx="55" cy="29" r="2.2" fill="white" opacity="0.8"/>
-
-      <!-- Pour stream dots -->
-      <circle cx="56.2" cy="33" r="1.6" fill="white" opacity="0.45"/>
-      <circle cx="55.5" cy="36.5" r="1.1" fill="white" opacity="0.28"/>
-      <circle cx="56.8" cy="39.5" r="0.7" fill="white" opacity="0.15"/>
-    </g>
-
-    <!-- JD Lettermark -->
-    <text
-      x="36"
-      y="33"
-      text-anchor="middle"
-      font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
-      font-weight="900"
-      font-size="22"
-      fill="white"
-      letter-spacing="2"
-    >JD</text>
-  </g>
-
-  <!-- ===== TEXT SECTION ===== -->
-
-  <!-- "JD" - bold primary -->
-  <text
-    x="80"
-    y="35"
-    font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
-    font-weight="900"
-    font-size="28"
-    fill="#1A1A1A"
-    letter-spacing="1"
-  >JD</text>
-
-  <!-- "CONCRETE" - red -->
-  <text
-    x="120"
-    y="35"
-    font-family="'Helvetica Neue', 'Arial Black', Arial, sans-serif"
-    font-weight="800"
-    font-size="21"
-    fill="#CC0000"
-    letter-spacing="1.5"
-  >CONCRETE</text>
-
-  <!-- "PUMPING" - dark grey, tracked out -->
-  <text
-    x="80"
-    y="53"
-    font-family="'Helvetica Neue', Arial, sans-serif"
-    font-weight="700"
-    font-size="15"
-    fill="#555555"
-    letter-spacing="5.5"
-  >PUMPING</text>
-
-  <!-- Red accent line -->
-  <rect x="80" y="59" width="105" height="2.5" fill="#CC0000" rx="1.25"/>
+  <!-- Red accent line under PUMPING -->
+  <line x1="60" y1="51" x2="115" y2="51" stroke="#CC0000" stroke-width="2"/>
 
   <!-- Tagline -->
-  <text
-    x="80"
-    y="72"
-    font-family="'Helvetica Neue', Arial, sans-serif"
-    font-weight="600"
-    font-size="7.5"
-    fill="#888888"
-    letter-spacing="2.8"
-  >ORANGE COUNTY &amp; LOS ANGELES</text>
+  <text x="60" y="57.5" font-family="Arial,Helvetica Neue,sans-serif" font-size="7" fill="#888888" letter-spacing="0.8">ORANGE COUNTY &amp; LOS ANGELES</text>
 </svg>

@@ -36,15 +36,15 @@ const quickServices = [
   { icon: Truck, title: "Ready Mix Concrete Delivery", desc: "Quality concrete delivered on time. Custom mixes from 2,500 to 6,000+ PSI for any project size.", slug: "ready-mix-concrete", image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80", typeLabel: "Delivery" },
   { icon: GitBranch, title: "Line Pump Hire", desc: "Flexible hose lines up to 200+ meters for tight access.", slug: "line-pump-hire", image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80", typeLabel: "Equipment" },
   { icon: Home, title: "Residential Foundations", desc: "Precision placement for new homes, additions & ADUs.", slug: "residential-foundations", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80", typeLabel: "Residential" },
-  { icon: Car, title: "Driveways & Sidewalks", desc: "Stamped, colored & standard concrete paving.", slug: "driveways-sidewalks", image: "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80", typeLabel: "Residential" },
+  { icon: Car, title: "Driveways & Sidewalks", desc: "Stamped, colored & standard concrete paving.", slug: "driveways-sidewalks", image: "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=600&q=80", typeLabel: "Residential" },
   { icon: Waves, title: "Patios & Pool Decks", desc: "Transform outdoor living with precision placement.", slug: "patios-pool-decks", image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80", typeLabel: "Outdoor" },
-  { icon: BrickWall, title: "Retaining Walls", desc: "Engineered concrete for retaining walls.", slug: "retaining-walls", image: "https://images.unsplash.com/photo-1590644365607-1c5a0a1e9b9c?w=600&q=80", typeLabel: "Structural" },
+  { icon: BrickWall, title: "Retaining Walls", desc: "Engineered concrete for retaining walls.", slug: "retaining-walls", image: "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=80", typeLabel: "Structural" },
   { icon: Building2, title: "Commercial Projects", desc: "Large-scale placement for commercial builds.", slug: "commercial-projects", image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80", typeLabel: "Commercial" },
   { icon: Siren, title: "Emergency Services", desc: "24/7 rapid response for urgent projects.", slug: "emergency-services", image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80", typeLabel: "24/7" },
 ];
 
 const recentProjects = [
-  { title: "Custom Driveway Installation", location: "Anaheim Hills, CA", type: "Residential", image: "https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80" },
+  { title: "Custom Driveway Installation", location: "Anaheim Hills, CA", type: "Residential", image: "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=600&q=80" },
   { title: "Pool Deck & Patio", location: "Irvine, CA", type: "Pool Deck", image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" },
   { title: "New Home Foundation", location: "Yorba Linda, CA", type: "Residential", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80" },
   { title: "Commercial Retail Center", location: "Huntington Beach, CA", type: "Commercial", image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80" },
