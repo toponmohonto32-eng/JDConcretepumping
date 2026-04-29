@@ -227,7 +227,7 @@ export default function AboutPage() {
       {/* ============================================================ */}
       <Section className="relative overflow-hidden bg-jd-black py-28 md:py-36" id="about-hero">
         <img
-          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1668056511860-181d73e164db?w=1920&q=80"
           alt="Concrete pumping team at work"
           className="absolute inset-0 w-full h-full object-cover"
         />
@@ -309,7 +309,7 @@ export default function AboutPage() {
               className="relative overflow-hidden rounded-2xl bg-jd-black p-10 md:p-14"
             >
               <img
-                src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=800&q=80"
+                src="https://images.unsplash.com/photo-1772632905125-79bb4a9edb7d?w=800&q=80"
                 alt="Concrete pump equipment"
                 className="absolute inset-0 w-full h-full object-cover opacity-30"
               />
@@ -807,7 +807,7 @@ export default function AboutPage() {
       {/* ============================================================ */}
       <section className="relative overflow-hidden bg-jd-black py-20 md:py-28">
         <img
-          src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1728333689594-9aaaf19dde10?w=1920&q=80"
           alt=""
           className="absolute inset-0 w-full h-full object-cover object-center opacity-20"
         />

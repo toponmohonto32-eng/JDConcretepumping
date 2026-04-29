@@ -541,7 +541,7 @@ export default function ServiceDetailPage() {
       <section className="relative bg-jd-black pb-16 pt-32 sm:pt-40">
         <div className="absolute inset-0">
           <img
-            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
+            src="https://images.unsplash.com/photo-1725543186377-83b872c04bfd?w=1920&q=80"
             alt="Concrete pumping equipment"
             className="h-full w-full object-cover object-center opacity-30"
           />

@@ -79,7 +79,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
               name: "JD Concrete Pumping, Inc.",
-              image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80",
+              image: "https://images.unsplash.com/photo-1772632905125-79bb4a9edb7d?w=1200&q=80",
               url: "https://www.jdconcretepumping.com",
               telephone: "+1-626-926-7987",
               address: {

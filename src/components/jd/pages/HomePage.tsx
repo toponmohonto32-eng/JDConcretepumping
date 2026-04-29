@@ -32,24 +32,24 @@ const trustBadges = [
 ];
 
 const quickServices = [
-  { icon: ArrowUpFromLine, title: "Boom Pump Hire", desc: "Reach up to 47 meters with state-of-the-art boom pumps.", slug: "boom-pump-hire", image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80", typeLabel: "Equipment" },
-  { icon: Truck, title: "Ready Mix Concrete Delivery", desc: "Quality concrete delivered on time. Custom mixes from 2,500 to 6,000+ PSI for any project size.", slug: "ready-mix-concrete", image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80", typeLabel: "Delivery" },
-  { icon: GitBranch, title: "Line Pump Hire", desc: "Flexible hose lines up to 200+ meters for tight access.", slug: "line-pump-hire", image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80", typeLabel: "Equipment" },
-  { icon: Home, title: "Residential Foundations", desc: "Precision placement for new homes, additions & ADUs.", slug: "residential-foundations", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80", typeLabel: "Residential" },
-  { icon: Car, title: "Driveways & Sidewalks", desc: "Stamped, colored & standard concrete paving.", slug: "driveways-sidewalks", image: "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=600&q=80", typeLabel: "Residential" },
-  { icon: Waves, title: "Patios & Pool Decks", desc: "Transform outdoor living with precision placement.", slug: "patios-pool-decks", image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80", typeLabel: "Outdoor" },
-  { icon: BrickWall, title: "Retaining Walls", desc: "Engineered concrete for retaining walls.", slug: "retaining-walls", image: "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=80", typeLabel: "Structural" },
+  { icon: ArrowUpFromLine, title: "Boom Pump Hire", desc: "Reach up to 47 meters with state-of-the-art boom pumps.", slug: "boom-pump-hire", image: "https://images.unsplash.com/photo-1725543186377-83b872c04bfd?w=600&q=80", typeLabel: "Equipment" },
+  { icon: Truck, title: "Ready Mix Concrete Delivery", desc: "Quality concrete delivered on time. Custom mixes from 2,500 to 6,000+ PSI for any project size.", slug: "ready-mix-concrete", image: "https://images.unsplash.com/photo-1728333689594-9aaaf19dde10?w=600&q=80", typeLabel: "Delivery" },
+  { icon: GitBranch, title: "Line Pump Hire", desc: "Flexible hose lines up to 200+ meters for tight access.", slug: "line-pump-hire", image: "https://images.unsplash.com/photo-1776202128321-2576846d556c?w=600&q=80", typeLabel: "Equipment" },
+  { icon: Home, title: "Residential Foundations", desc: "Precision placement for new homes, additions & ADUs.", slug: "residential-foundations", image: "https://images.unsplash.com/photo-1685464196387-854858ce0f4f?w=600&q=80", typeLabel: "Residential" },
+  { icon: Car, title: "Driveways & Sidewalks", desc: "Stamped, colored & standard concrete paving.", slug: "driveways-sidewalks", image: "https://images.unsplash.com/photo-1633319987184-55abe254437e?w=600&q=80", typeLabel: "Residential" },
+  { icon: Waves, title: "Patios & Pool Decks", desc: "Transform outdoor living with precision placement.", slug: "patios-pool-decks", image: "https://images.unsplash.com/photo-1757803772778-59ba09d0adcc?w=600&q=80", typeLabel: "Outdoor" },
+  { icon: BrickWall, title: "Retaining Walls", desc: "Engineered concrete for retaining walls.", slug: "retaining-walls", image: "https://images.unsplash.com/photo-1641698680673-edab78703c0b?w=600&q=80", typeLabel: "Structural" },
   { icon: Building2, title: "Commercial Projects", desc: "Large-scale placement for commercial builds.", slug: "commercial-projects", image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80", typeLabel: "Commercial" },
-  { icon: Siren, title: "Emergency Services", desc: "24/7 rapid response for urgent projects.", slug: "emergency-services", image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80", typeLabel: "24/7" },
+  { icon: Siren, title: "Emergency Services", desc: "24/7 rapid response for urgent projects.", slug: "emergency-services", image: "https://images.unsplash.com/photo-1673978483362-7394ef237825?w=600&q=80", typeLabel: "24/7" },
 ];
 
 const recentProjects = [
-  { title: "Custom Driveway Installation", location: "Anaheim Hills, CA", type: "Residential", image: "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=600&q=80" },
-  { title: "Pool Deck & Patio", location: "Irvine, CA", type: "Pool Deck", image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" },
-  { title: "New Home Foundation", location: "Yorba Linda, CA", type: "Residential", image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80" },
+  { title: "Custom Driveway Installation", location: "Anaheim Hills, CA", type: "Residential", image: "https://images.unsplash.com/photo-1633319987184-55abe254437e?w=600&q=80" },
+  { title: "Pool Deck & Patio", location: "Irvine, CA", type: "Pool Deck", image: "https://images.unsplash.com/photo-1757803772778-59ba09d0adcc?w=600&q=80" },
+  { title: "New Home Foundation", location: "Yorba Linda, CA", type: "Residential", image: "https://images.unsplash.com/photo-1685464196387-854858ce0f4f?w=600&q=80" },
   { title: "Commercial Retail Center", location: "Huntington Beach, CA", type: "Commercial", image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80" },
-  { title: "Backyard Oasis Patio", location: "Newport Beach, CA", type: "Pool Deck", image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" },
-  { title: "ADU Foundation", location: "Fullerton, CA", type: "Residential", image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80" },
+  { title: "Backyard Oasis Patio", location: "Newport Beach, CA", type: "Pool Deck", image: "https://images.unsplash.com/photo-1685366309327-d9600b3d6a7c?w=600&q=80" },
+  { title: "ADU Foundation", location: "Fullerton, CA", type: "Residential", image: "https://images.unsplash.com/photo-1673978483362-7394ef237825?w=600&q=80" },
 ];
 
 const containerVariants = {
@@ -71,7 +71,7 @@ export default function HomePage() {
       <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-jd-black">
         <div className="absolute left-0 top-0 z-20 h-1 w-full bg-jd-red" />
         <div className="absolute inset-0">
-          <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80" alt="Concrete pumping truck" className="h-full w-full object-cover object-center" />
+          <img src="https://images.unsplash.com/photo-1772632905125-79bb4a9edb7d?w=1920&q=80" alt="Concrete pumping truck" className="h-full w-full object-cover object-center" />
         </div>
         <div className="concrete-pattern absolute inset-0" />
         <div className="hero-gradient absolute inset-0" />
@@ -309,7 +309,7 @@ export default function HomePage() {
               transition={{ duration: 0.6 }}
               className="relative flex min-h-[360px] flex-col overflow-hidden bg-jd-black sm:min-h-[420px] lg:col-span-2 lg:rounded-l-2xl"
             >
-              <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="Construction workers" className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
+              <img src="https://images.unsplash.com/photo-1668056511860-181d73e164db?w=800&q=80" alt="Construction workers" className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
               <div className="absolute inset-0 bg-gradient-to-t from-jd-black/80 via-jd-black/30 to-transparent" />
               <div className="relative z-10 flex h-full flex-col justify-end p-8">
                 <span className="text-7xl font-extrabold text-jd-red sm:text-8xl lg:text-9xl">22+</span>
@@ -349,7 +349,7 @@ export default function HomePage() {
       {/* CTA Section */}
       <section className="relative overflow-hidden bg-jd-black py-20 sm:py-28">
         <img
-          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1728333689594-9aaaf19dde10?w=1920&q=80"
           alt=""
           className="absolute inset-0 h-full w-full object-cover opacity-10"
         />

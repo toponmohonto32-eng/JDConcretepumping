@@ -141,15 +141,15 @@ const itemVariants = {
 };
 
 const serviceImages: Record<string, string> = {
-  "boom-pump-hire": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80",
-  "ready-mix-concrete": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80",
-  "line-pump-hire": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80",
-  "residential-foundations": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80",
-  "driveways-sidewalks": "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=600&q=80",
-  "patios-pool-decks": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
-  "retaining-walls": "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=600&q=80",
+  "boom-pump-hire": "https://images.unsplash.com/photo-1725543186377-83b872c04bfd?w=600&q=80",
+  "ready-mix-concrete": "https://images.unsplash.com/photo-1728333689594-9aaaf19dde10?w=600&q=80",
+  "line-pump-hire": "https://images.unsplash.com/photo-1776202128321-2576846d556c?w=600&q=80",
+  "residential-foundations": "https://images.unsplash.com/photo-1685464196387-854858ce0f4f?w=600&q=80",
+  "driveways-sidewalks": "https://images.unsplash.com/photo-1633319987184-55abe254437e?w=600&q=80",
+  "patios-pool-decks": "https://images.unsplash.com/photo-1757803772778-59ba09d0adcc?w=600&q=80",
+  "retaining-walls": "https://images.unsplash.com/photo-1641698680673-edab78703c0b?w=600&q=80",
   "commercial-projects": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80",
-  "emergency-services": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80",
+  "emergency-services": "https://images.unsplash.com/photo-1673978483362-7394ef237825?w=600&q=80",
 };
 
 export default function ServicesPage() {
@@ -161,7 +161,7 @@ export default function ServicesPage() {
       <section className="relative flex min-h-[480px] items-center justify-center overflow-hidden bg-jd-black">
         <div className="absolute left-0 top-0 z-20 h-1 w-full bg-jd-red" />
         <img
-          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1725543186377-83b872c04bfd?w=1920&q=80"
           alt="Concrete pumping equipment at job site"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />

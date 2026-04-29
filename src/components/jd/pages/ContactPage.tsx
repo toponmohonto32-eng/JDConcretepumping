@@ -128,8 +128,8 @@ export default function ContactPage() {
       {/* ===== HERO ===== */}
       <section className="relative flex min-h-[420px] items-center justify-center overflow-hidden bg-jd-black sm:min-h-[480px]">
         <img
-          src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1920&q=80"
-          alt="Construction site"
+          src="https://images.unsplash.com/photo-1685464196387-854858ce0f4f?w=1920&q=80"
+          alt="Concrete construction site"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="concrete-pattern absolute inset-0" />
@@ -547,7 +547,7 @@ export default function ContactPage() {
       {/* ===== CTA — Prefer to Talk? ===== */}
       <section className="relative overflow-hidden bg-jd-black py-20 sm:py-24">
         <img
-          src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1728333689594-9aaaf19dde10?w=1920&q=80"
           alt=""
           className="absolute inset-0 h-full w-full object-cover object-center opacity-10"
         />

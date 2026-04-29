@@ -227,7 +227,7 @@ export default function ProcessPage() {
       {/* ===== HERO SECTION ===== */}
       <section className="relative bg-jd-black overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1668056511860-181d73e164db?w=1920&q=80"
           alt="Concrete pumping process"
           className="absolute inset-0 w-full h-full object-cover"
         />
@@ -584,7 +584,7 @@ export default function ProcessPage() {
       {/* ===== CTA SECTION ===== */}
       <section className="relative bg-jd-black overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1776202128321-2576846d556c?w=1920&q=80"
           alt=""
           className="absolute inset-0 w-full h-full object-cover object-center opacity-20"
         />

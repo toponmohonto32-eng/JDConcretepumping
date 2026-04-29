@@ -128,14 +128,14 @@ const filterTabs: ("All" | "Residential" | "Commercial" | "Pool Deck" | "Drivewa
 ];
 
 const projectImages: Record<string, string> = {
-  "custom-driveway-installation": "https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=600&q=80",
-  "pool-deck-patio": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
-  "new-home-foundation": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80",
+  "custom-driveway-installation": "https://images.unsplash.com/photo-1633319987184-55abe254437e?w=600&q=80",
+  "pool-deck-patio": "https://images.unsplash.com/photo-1757803772778-59ba09d0adcc?w=600&q=80",
+  "new-home-foundation": "https://images.unsplash.com/photo-1685464196387-854858ce0f4f?w=600&q=80",
   "commercial-retail-center": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&q=80",
-  "backyard-oasis-patio": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80",
-  "adu-foundation": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80",
-  "stamped-concrete-driveway": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&q=80",
-  "townhome-complex": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80",
+  "backyard-oasis-patio": "https://images.unsplash.com/photo-1685366309327-d9600b3d6a7c?w=600&q=80",
+  "adu-foundation": "https://images.unsplash.com/photo-1673978483362-7394ef237825?w=600&q=80",
+  "stamped-concrete-driveway": "https://images.unsplash.com/photo-1618579830810-e89b6d35ff56?w=600&q=80",
+  "townhome-complex": "https://images.unsplash.com/photo-1776202128321-2576846d556c?w=600&q=80",
 };
 
 const containerVariants = {
@@ -159,7 +159,7 @@ export default function ProjectsPage() {
       {/* Hero Section */}
       <section className="relative flex min-h-[420px] items-center justify-center overflow-hidden bg-jd-black sm:min-h-[480px]">
         <img
-          src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1641698680673-edab78703c0b?w=1920&q=80"
           alt="Construction project"
           className="absolute inset-0 w-full h-full object-cover"
         />
@@ -350,7 +350,7 @@ export default function ProjectsPage() {
       {/* CTA Section */}
       <section className="relative bg-jd-black py-20 sm:py-28">
         <img
-          src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1728333689594-9aaaf19dde10?w=1920&q=80"
           alt=""
           className="absolute inset-0 w-full h-full object-cover opacity-20"
         />

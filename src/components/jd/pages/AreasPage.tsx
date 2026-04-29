@@ -119,8 +119,8 @@ export default function AreasPage() {
       {/* ===== HERO ===== */}
       <section className="relative flex min-h-[420px] items-center justify-center overflow-hidden bg-jd-black sm:min-h-[480px]">
         <img
-          src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80"
-          alt="Southern California landscape"
+          src="https://images.unsplash.com/photo-1660502316360-327f4741d887?w=1920&q=80"
+          alt="Concrete pumping service area"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="concrete-pattern absolute inset-0" />
@@ -308,7 +308,7 @@ export default function AreasPage() {
       {/* ===== CTA — Don't See Your City? ===== */}
       <section className="relative overflow-hidden bg-jd-black py-20 sm:py-24">
         <img
-          src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=1920&q=80"
+          src="https://images.unsplash.com/photo-1641698680673-edab78703c0b?w=1920&q=80"
           alt=""
           className="absolute inset-0 h-full w-full object-cover object-center opacity-10"
         />

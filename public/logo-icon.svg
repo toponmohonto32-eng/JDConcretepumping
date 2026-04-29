@@ -1,18 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" width="52" height="52">
   <defs>
     <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#E01010"/>
-      <stop offset="100%" stop-color="#AA0000"/>
+      <stop offset="0%" stop-color="#E01515"/>
+      <stop offset="100%" stop-color="#990000"/>
     </linearGradient>
     <linearGradient id="armGrad" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0%" stop-color="#CC0000"/>
-      <stop offset="100%" stop-color="#FF2020"/>
+      <stop offset="0%" stop-color="#FFB800"/>
+      <stop offset="100%" stop-color="#FFD54F"/>
     </linearGradient>
   </defs>
-  <path d="M 4,3 L 48,3 L 48,28 Q 48,48 26,50 Q 4,48 4,28 Z" fill="url(#shieldGrad)" />
-  <path d="M 18,42 L 18,35 L 23,27 L 31,19 L 38,12 L 43,7"
-        fill="none" stroke="url(#armGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
-  <circle cx="43" cy="7" r="1.5" fill="#FFFFFF" opacity="0.25"/>
-  <rect x="14" y="40" width="10" height="2.5" rx="1" fill="#FFFFFF" opacity="0.15"/>
-  <text x="26" y="33" text-anchor="middle" font-family="Arial Black, Arial, Helvetica Neue, sans-serif" font-size="20" font-weight="900" fill="#FFFFFF" letter-spacing="1.5">JD</text>
+  <!-- Shield shape -->
+  <path d="M 4,4 L 48,4 L 48,27 Q 48,48 26,50 Q 4,48 4,27 Z" fill="url(#shieldGrad)" />
+  <!-- Inner border highlight -->
+  <path d="M 7,7 L 45,7 L 45,27 Q 45,45 26,47 Q 7,45 7,27 Z" fill="none" stroke="#FFFFFF" stroke-width="0.5" opacity="0.2"/>
+  <!-- Concrete pump arm -->
+  <path d="M 16,40 L 16,32 L 22,26 L 32,18 L 40,11 L 45,7"
+        fill="none" stroke="url(#armGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Boom nozzle -->
+  <circle cx="45" cy="7" r="2.5" fill="#FFD54F"/>
+  <!-- Pump base -->
+  <rect x="13" y="38" width="6" height="4" rx="1" fill="#FFFFFF" opacity="0.9"/>
+  <!-- JD Text -->
+  <text x="26" y="36" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="19" font-weight="900" fill="#FFFFFF" letter-spacing="2">JD</text>
 </svg>
