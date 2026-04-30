@@ -180,25 +180,27 @@ html {
   animation: shimmer 2s infinite;
 }
 
-/* Hero gradient overlay - dramatic full-bleed style like abconcretepumpservice.com */
+/* Hero gradient overlay - clean style matching royalpumpingandjetting.com
+   Uses Tailwind classes directly: bg-gradient-to-b from-jd-black/70 via-jd-black/50 to-jd-black/90
+   This class is kept as a fallback but inline Tailwind is preferred. */
 .hero-gradient {
   background: linear-gradient(
     180deg,
     rgba(26,26,26,0.7) 0%,
     rgba(26,26,26,0.5) 40%,
     rgba(26,26,26,0.65) 70%,
-    rgba(26,26,26,0.92) 100%
+    rgba(26,26,26,0.90) 100%
   );
 }
 
-/* Diagonal stripe pattern for construction theme */
+/* Diagonal stripe pattern for construction theme - subtle depth on sections */
 .concrete-pattern {
   background-image: repeating-linear-gradient(
     45deg,
     transparent,
     transparent 10px,
-    rgba(0,0,0,0.02) 10px,
-    rgba(0,0,0,0.02) 20px
+    rgba(255,255,255,0.015) 10px,
+    rgba(255,255,255,0.015) 20px
   );
 }
 
